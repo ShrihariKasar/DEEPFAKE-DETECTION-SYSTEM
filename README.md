@@ -19,6 +19,20 @@
 
 ---
 
+## 🚀 How to Run
+
+### Prerequisites
+- **Python**: 3.10+ & pip
+
+### Start Application (Terminal 1)
+```bash
+pip install -r requirements.txt
+python app.py
+```
+> 🌐 **Web Application**: http://127.0.0.1:5000
+
+---
+
 ## 📌 Table of Contents
 
 - [Overview](#-overview)
