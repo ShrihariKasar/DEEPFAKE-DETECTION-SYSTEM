@@ -8,7 +8,18 @@ import numpy as np
 import cv2
 import torch
 import torch.nn as nn
-from torchvision import models, transforms
+import types
+try:
+    from torchvision import models, transforms
+except RuntimeError as e:
+    if "torchvision::nms" in str(e) or "operator torchvision" in str(e):
+        sys.modules['torchvision._meta_registrations'] = types.ModuleType('torchvision._meta_registrations')
+        sys.modules['torchvision._autograd_registrations'] = types.ModuleType('torchvision._autograd_registrations')
+        if 'torchvision' in sys.modules:
+            del sys.modules['torchvision']
+        from torchvision import models, transforms
+    else:
+        raise
 from PIL import Image
 
 sys.path.insert(0, os.path.abspath("."))

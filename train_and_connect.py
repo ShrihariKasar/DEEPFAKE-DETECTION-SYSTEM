@@ -18,12 +18,25 @@ import time
 if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(line_buffering=True)
 
+import sys
+import types
 import cv2
 import numpy as np
 import torch
 from torch import nn, optim
 from torch.utils.data import DataLoader, Dataset
-from torchvision import models, transforms
+
+try:
+    from torchvision import models, transforms
+except RuntimeError as e:
+    if "torchvision::nms" in str(e) or "operator torchvision" in str(e):
+        sys.modules['torchvision._meta_registrations'] = types.ModuleType('torchvision._meta_registrations')
+        sys.modules['torchvision._autograd_registrations'] = types.ModuleType('torchvision._autograd_registrations')
+        if 'torchvision' in sys.modules:
+            del sys.modules['torchvision']
+        from torchvision import models, transforms
+    else:
+        raise
 from PIL import Image
 
 device = "cuda" if torch.cuda.is_available() else "cpu"

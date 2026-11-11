@@ -1,7 +1,19 @@
+import sys
+import types
 import torch
 from torch import nn, optim
 from torch.utils.data import DataLoader
-from torchvision import datasets, transforms, models
+try:
+    from torchvision import datasets, transforms, models
+except RuntimeError as e:
+    if "torchvision::nms" in str(e) or "operator torchvision" in str(e):
+        sys.modules['torchvision._meta_registrations'] = types.ModuleType('torchvision._meta_registrations')
+        sys.modules['torchvision._autograd_registrations'] = types.ModuleType('torchvision._autograd_registrations')
+        if 'torchvision' in sys.modules:
+            del sys.modules['torchvision']
+        from torchvision import datasets, transforms, models
+    else:
+        raise
 from tqdm import tqdm
 
 device = "cuda" if torch.cuda.is_available() else "cpu"
