@@ -1,19 +1,12 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {2.1}{\ignorespaces Summary of Related Research Literature}}{8}{table.caption.26}%
+\contentsline {table}{\numberline {2.1}{\ignorespaces Market Survey of Existing Deepfake Detection Solutions}}{5}{table.caption.18}%
+\contentsline {table}{\numberline {2.2}{\ignorespaces Literature Survey Summary of Recent Research Publications}}{7}{table.caption.20}%
+\contentsline {table}{\numberline {2.3}{\ignorespaces Core Techniques and Their Purpose in the Proposed Architecture}}{8}{table.caption.22}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {3.1}{\ignorespaces System Hardware Requirements}}{15}{table.caption.57}%
-\contentsline {table}{\numberline {3.2}{\ignorespaces System Software Requirements}}{15}{table.caption.59}%
-\addvspace {10\p@ }
-\addvspace {10\p@ }
-\addvspace {10\p@ }
-\addvspace {10\p@ }
-\contentsline {table}{\numberline {7.1}{\ignorespaces Project Implementation Roadmap and Work Breakdown Schedule}}{51}{table.caption.209}%
-\contentsline {table}{\numberline {7.2}{\ignorespaces Systematic Risk Management and Mitigation Matrix}}{52}{table.caption.211}%
-\addvspace {10\p@ }
-\contentsline {table}{\numberline {8.1}{\ignorespaces Latency Breakdown Across Processing Pipeline Stages}}{59}{table.caption.240}%
-\contentsline {table}{\numberline {8.2}{\ignorespaces Comprehensive Quantitative Benchmark Comparison Across Model Architectures}}{59}{table.caption.242}%
-\contentsline {table}{\numberline {8.3}{\ignorespaces Zero-Shot Cross-Dataset Generalization Performance (ROC-AUC)}}{60}{table.caption.244}%
+\contentsline {table}{\numberline {3.1}{\ignorespaces Hardware Specifications}}{10}{table.caption.41}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Software Environment and Dependencies}}{11}{table.caption.43}%
+\contentsline {table}{\numberline {3.3}{\ignorespaces Project Completion Milestone Schedule and Phase Breakdown}}{13}{table.caption.48}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {10.1}{\ignorespaces Record of B.E. Project Stage-I Continuous Assessment Assignments}}{71}{table.caption.285}%
+\addvspace {10\p@ }

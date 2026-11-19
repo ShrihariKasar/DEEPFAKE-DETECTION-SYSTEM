@@ -1,20 +1,24 @@
 {% extends "base.html" %}
 
-{% block title %}Analysis Dossier #SMDS-DF-{{ '%05d' % scan.id }} | Ai Based Synthetic Media Detection System{% endblock %}
+{% block title %}Analysis Dossier #SMDS-DF-{{ '%05d' % scan.id }} | AI-Based Deepfake Detection and Verification System{% endblock %}
 
 {% block content %}
-<div class="container">
+<div class="container py-2">
     <!-- Breadcrumb & Case Meta Bar -->
-    <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-3 pb-2 border-bottom border-secondary border-opacity-25">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-4 pb-3 border-bottom border-secondary border-opacity-25">
         <div>
-            <span class="forensic-header-tag"><i class="bi bi-file-earmark-medical me-1"></i> FORENSIC VERIFICATION DOSSIER</span>
-            <h3 class="fw-bold mb-0">Case Reference: SMDS-DF-{{ '%05d' % scan.id }}</h3>
+            <div class="d-inline-flex align-items-center gap-2 forensic-header-tag">
+                <i class="bi bi-file-earmark-medical text-info"></i> FORENSIC VERIFICATION DOSSIER
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <h3 class="fw-bold mb-0" style="letter-spacing: -0.01em;">Case Reference: <span class="font-monospace text-info">SMDS-DF-{{ '%05d' % scan.id }}</span></h3>
+            </div>
         </div>
-        <div class="d-flex gap-2 mt-2 mt-md-0 font-monospace small">
-            <span class="badge bg-dark border border-secondary text-secondary">
-                <i class="bi bi-clock me-1"></i> {{ scan.created_at }}
+        <div class="d-flex gap-2 mt-3 mt-md-0 font-monospace small">
+            <span class="badge border border-secondary text-secondary p-2 d-flex align-items-center gap-1" style="background: var(--bg-surface-elevated, #10192e);">
+                <i class="bi bi-clock me-1 text-muted"></i> {{ scan.created_at }}
             </span>
-            <span class="badge bg-dark border border-secondary text-info">
+            <span class="badge border border-secondary text-info p-2 d-flex align-items-center gap-1" style="background: var(--bg-surface-elevated, #10192e);">
                 <i class="bi bi-file-earmark me-1"></i> {{ scan.original_name }}
             </span>
         </div>
@@ -24,10 +28,10 @@
     <div class="row g-4">
         <!-- LEFT COLUMN: Visual Evidence Viewer with Tabs -->
         <div class="col-lg-7">
-            <div class="forensic-card h-100">
+            <div class="forensic-card h-100 d-flex flex-column">
                 <div class="d-flex justify-content-between align-items-center mb-3">
                     <span class="forensic-header-tag"><i class="bi bi-camera me-1"></i> VISUAL EVIDENCE & ATTENTION MAPS</span>
-                    <span class="badge bg-dark border border-secondary text-muted small">
+                    <span class="badge border border-secondary text-muted small p-2" style="background: var(--bg-surface-elevated, #10192e);">
                         {% if scan.face_detected %}
                             <i class="bi bi-person-bounding-box text-success me-1"></i> Face Isolated
                         {% else %}
@@ -60,14 +64,14 @@
                     </li>
                 </ul>
 
-                <!-- Evidence Tab Content -->
-                <div class="tab-content text-center p-2 rounded" style="background: rgba(0, 0, 0, 0.4); border: 1px solid var(--border-subtle); min-height: 380px; display: flex; align-items: center; justify-content: center;">
+                <!-- Evidence Tab Content (Darkroom Viewport) -->
+                <div class="tab-content flex-grow-1 text-center p-3 evidence-viewport">
                     
                     <!-- 1. Overlay Tab -->
                     <div class="tab-pane fade show active w-100" id="content-overlay" role="tabpanel">
                         {% if scan.overlay_path %}
-                            <img src="/uploads/{{ scan.overlay_path }}" class="img-fluid rounded shadow" style="max-height: 440px; object-fit: contain;" alt="Artifact Overlay">
-                            <div class="mt-2 text-secondary small font-monospace">Grad-CAM tensor blended with facial structure (Cyan box: suspicious region)</div>
+                            <img src="/uploads/{{ scan.overlay_path }}" class="img-fluid rounded shadow-lg" style="max-height: 440px; object-fit: contain; border: 1px solid rgba(255, 255, 255, 0.1);" alt="Artifact Overlay">
+                            <div class="mt-3 text-secondary small font-monospace"><i class="bi bi-info-circle text-info me-1"></i> Grad-CAM tensor blended with facial structure (Cyan box: suspicious region)</div>
                         {% else %}
                             <p class="text-muted">Overlay map not generated.</p>
                         {% endif %}
@@ -76,8 +80,8 @@
                     <!-- 2. Heatmap Tab -->
                     <div class="tab-pane fade w-100" id="content-heatmap" role="tabpanel">
                         {% if scan.heatmap_path %}
-                            <img src="/uploads/{{ scan.heatmap_path }}" class="img-fluid rounded shadow" style="max-height: 440px; object-fit: contain;" alt="Grad-CAM Heatmap">
-                            <div class="mt-2 text-secondary small font-monospace">ResNet-18 Layer 4 Class Activation Intensity (Jet Spectrum)</div>
+                            <img src="/uploads/{{ scan.heatmap_path }}" class="img-fluid rounded shadow-lg" style="max-height: 440px; object-fit: contain; border: 1px solid rgba(255, 255, 255, 0.1);" alt="Grad-CAM Heatmap">
+                            <div class="mt-3 text-secondary small font-monospace"><i class="bi bi-fire text-danger me-1"></i> ResNet-18 Layer 4 Class Activation Intensity (Jet Spectrum)</div>
                         {% else %}
                             <p class="text-muted">Heatmap not available.</p>
                         {% endif %}
@@ -86,8 +90,8 @@
                     <!-- 3. Facial ROI Tab -->
                     <div class="tab-pane fade w-100" id="content-face" role="tabpanel">
                         {% if scan.face_crop_path %}
-                            <img src="/uploads/{{ scan.face_crop_path }}" class="img-fluid rounded shadow" style="max-height: 440px; object-fit: contain;" alt="Facial ROI Crop">
-                            <div class="mt-2 text-secondary small font-monospace">Cropped facial bounding region with 25% contextual border padding</div>
+                            <img src="/uploads/{{ scan.face_crop_path }}" class="img-fluid rounded shadow-lg" style="max-height: 440px; object-fit: contain; border: 1px solid rgba(255, 255, 255, 0.1);" alt="Facial ROI Crop">
+                            <div class="mt-3 text-secondary small font-monospace"><i class="bi bi-bounding-box text-success me-1"></i> Cropped facial bounding region with 25% contextual border padding</div>
                         {% else %}
                             <p class="text-muted">Face crop not available.</p>
                         {% endif %}
@@ -96,28 +100,28 @@
                     <!-- 4. Original Media Tab -->
                     <div class="tab-pane fade w-100" id="content-original" role="tabpanel">
                         {% if scan.media_type == 'video' %}
-                            <video controls class="img-fluid rounded" style="max-height: 440px;">
+                            <video controls class="img-fluid rounded shadow-lg" style="max-height: 440px; border: 1px solid rgba(255, 255, 255, 0.1);">
                                 <source src="/uploads/{{ scan.filename }}" type="video/mp4">
                                 Browser does not support video playback.
                             </video>
                         {% else %}
-                            <img src="/uploads/{{ scan.filename }}" class="img-fluid rounded shadow" style="max-height: 440px; object-fit: contain;" alt="Original File">
+                            <img src="/uploads/{{ scan.filename }}" class="img-fluid rounded shadow-lg" style="max-height: 440px; object-fit: contain; border: 1px solid rgba(255, 255, 255, 0.1);" alt="Original File">
                         {% endif %}
-                        <div class="mt-2 text-secondary small font-monospace">Raw uploaded artifact file</div>
+                        <div class="mt-3 text-secondary small font-monospace"><i class="bi bi-file-earmark-check text-info me-1"></i> Raw uploaded artifact file (Chain-of-Custody SHA-256 Intact)</div>
                     </div>
 
                 </div>
 
                 <!-- Suspicious Regions Alert Box -->
                 {% if scan.details and scan.details.suspicious_regions %}
-                <div class="mt-3 p-3 rounded" style="background: rgba(244, 63, 94, 0.08); border: 1px solid rgba(244, 63, 94, 0.25);">
+                <div class="mt-3 p-3 rounded" style="background: rgba(244, 63, 94, 0.08); border: 1px solid rgba(244, 63, 94, 0.28);">
                     <div class="d-flex align-items-center gap-2 mb-2 text-danger fw-bold small">
                         <i class="bi bi-crosshair fs-6"></i>
                         <span>LOCALIZED ANOMALOUS FACIAL REGIONS DETECTED ({{ scan.details.suspicious_regions|length }})</span>
                     </div>
                     <div class="d-flex flex-wrap gap-2">
                         {% for reg in scan.details.suspicious_regions %}
-                            <span class="badge bg-dark border border-danger text-light p-2 small font-monospace">
+                            <span class="badge border border-danger text-light p-2 small font-monospace" style="background: rgba(244, 63, 94, 0.15);">
                                 <i class="bi bi-geo-alt-fill text-danger me-1"></i> {{ reg.zone }} &bull; Activation: {{ reg.intensity }}%
                             </span>
                         {% endfor %}

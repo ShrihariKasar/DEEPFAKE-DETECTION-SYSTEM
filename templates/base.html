@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}Ai Based Synthetic Media Detection System | Deepfake Detection & Analysis Laboratory{% endblock %}</title>
+    <title>{% block title %}AI-Based Deepfake Detection and Verification System{% endblock %}</title>
     
     <!-- Google Fonts: Inter & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,6 +17,17 @@
     <!-- Custom Cyber-Forensics Design System -->
     <link href="{{ url_for('static', filename='css/forensics.css') }}" rel="stylesheet">
     <link href="{{ url_for('static', filename='css/chatbot.css') }}" rel="stylesheet">
+    
+    <!-- Instant Theme Bootstrap (Prevents theme flash) -->
+    <script>
+        (function() {
+            var savedTheme = localStorage.getItem('forensic_theme');
+            if (!savedTheme || savedTheme === 'obsidian' || savedTheme === 'sapphire') {
+                savedTheme = 'nebula';
+            }
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+    </script>
     {% block extra_head %}{% endblock %}
 </head>
 <body>
@@ -28,12 +39,12 @@
                 <div class="brand-logo-icon">
                     <i class="bi bi-shield-lock-fill text-white"></i>
                 </div>
-                <span>AI SYNTHETIC MEDIA <span style="color: var(--cyan-primary); font-weight: 400;">DETECTION SYSTEM</span></span>
+                <span>AI-BASED DEEPFAKE <span style="color: var(--cyan-primary); font-weight: 500;">DETECTION & VERIFICATION SYSTEM</span></span>
             </a>
 
             <div class="system-status-beacon d-none d-md-inline-flex">
                 <span class="status-dot"></span>
-                <span>RESNET-18 ACTIVE</span>
+                <span>RESNET-18 &bull; GRAD-CAM ACTIVE</span>
             </div>
         </div>
 
@@ -60,17 +71,44 @@
             </a>
             {% endif %}
 
-            <div class="ms-3 ps-2 border-start border-secondary d-flex align-items-center gap-2">
+            <!-- Theme Switcher Dropdown -->
+            <div class="dropdown ms-1">
+                <button class="theme-switcher-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" title="Switch UI Theme">
+                    <i class="bi bi-palette-fill text-accent"></i>
+                    <span id="current-theme-label" class="d-none d-lg-inline">Theme</span>
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end theme-dropdown-menu">
+                    <li><h6 class="dropdown-header font-monospace text-muted" style="font-size: 0.68rem; letter-spacing: 0.05em;">FORENSIC THEMES</h6></li>
+                    <li><button type="button" class="dropdown-item theme-dropdown-item" onclick="setForensicTheme('nebula')">
+                        <span class="rounded-circle" style="background: #8b5cf6; width: 10px; height: 10px; display: inline-block; box-shadow: 0 0 8px #8b5cf6;"></span>
+                        <span>Cosmic Nebula (Default)</span>
+                    </button></li>
+                    <li><button type="button" class="dropdown-item theme-dropdown-item" onclick="setForensicTheme('light')">
+                        <span class="rounded-circle" style="background: #4f46e5; width: 10px; height: 10px; display: inline-block; border: 1px solid #ccc;"></span>
+                        <span>Executive Light Studio</span>
+                    </button></li>
+                    <li><button type="button" class="dropdown-item theme-dropdown-item" onclick="setForensicTheme('emerald')">
+                        <span class="rounded-circle" style="background: #10b981; width: 10px; height: 10px; display: inline-block; box-shadow: 0 0 8px #10b981;"></span>
+                        <span>Tactical Emerald</span>
+                    </button></li>
+                    <li><button type="button" class="dropdown-item theme-dropdown-item" onclick="setForensicTheme('amber')">
+                        <span class="rounded-circle" style="background: #f59e0b; width: 10px; height: 10px; display: inline-block; box-shadow: 0 0 8px #f59e0b;"></span>
+                        <span>Solar Amber</span>
+                    </button></li>
+                </ul>
+            </div>
+
+            <div class="ms-2 ps-2 border-start border-secondary d-flex align-items-center gap-2">
                 {% if session.get('user_id') %}
                     <div class="dropdown">
                         <button class="btn btn-sm btn-forensic-outline dropdown-toggle" type="button" data-bs-toggle="dropdown">
                             <i class="bi bi-person-circle me-1 text-info"></i> {{ session.get('username') }}
                         </button>
-                        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end shadow">
+                        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end shadow border border-secondary border-opacity-25" style="background: var(--bg-surface-elevated, #10192e);">
                             <li><h6 class="dropdown-header font-monospace text-muted">{{ session.get('role')|upper }} CLEARANCE</h6></li>
-                            <li><a class="dropdown-item" href="{{ url_for('history') }}"><i class="bi bi-clock-history me-2"></i>My Scans</a></li>
-                            <li><hr class="dropdown-divider border-secondary"></li>
-                            <li><a class="dropdown-item text-danger" href="{{ url_for('logout') }}"><i class="bi bi-box-arrow-right me-2"></i>Sign Out</a></li>
+                            <li><a class="dropdown-item py-2" href="{{ url_for('history') }}"><i class="bi bi-clock-history me-2 text-info"></i>My Scans</a></li>
+                            <li><hr class="dropdown-divider border-secondary border-opacity-25"></li>
+                            <li><a class="dropdown-item py-2 text-danger" href="{{ url_for('logout') }}"><i class="bi bi-box-arrow-right me-2"></i>Sign Out</a></li>
                         </ul>
                     </div>
                 {% else %}
@@ -109,7 +147,7 @@
     <footer class="forensic-footer">
         <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
             <div>
-                <strong>Ai Based Synthetic Media Detection System</strong> &copy; 2026. All rights reserved.
+                <strong>AI-Based Deepfake Detection and Verification System</strong> &copy; 2026. All rights reserved.
             </div>
             <div class="d-flex gap-3 font-monospace" style="font-size: 0.75rem;">
                 <span>STATUS: OPERATIONAL</span>
@@ -129,7 +167,7 @@
     <!-- ========================================== -->
 
     <!-- Floating Chat Trigger Button (Icon Only) -->
-    <div id="deepguard-chat-trigger" class="deepguard-chat-trigger" title="Ask DeepGuard Forensic Assistant" aria-label="DeepGuard AI Assistant">
+    <div id="deepguard-chat-trigger" class="deepguard-chat-trigger" title="Ask AI Deepfake Assistant" aria-label="AI Deepfake Assistant">
         <div class="trigger-avatar">
             <i class="bi bi-robot"></i>
             <span class="trigger-badge-pulse"></span>
@@ -137,7 +175,7 @@
     </div>
 
     <!-- Chatbot Main Modal Widget -->
-    <div id="deepguard-chat-widget" class="deepguard-chat-widget" role="dialog" aria-label="DeepGuard AI Assistant">
+    <div id="deepguard-chat-widget" class="deepguard-chat-widget" role="dialog" aria-label="AI Deepfake Assistant">
         <!-- Chat Header -->
         <div class="chat-header">
             <div class="chat-header-identity">
@@ -146,7 +184,7 @@
                 </div>
                 <div class="chat-header-text">
                     <h6>
-                        <span>DeepGuard AI Assistant</span>
+                        <span>AI Forensics Assistant</span>
                     </h6>
                     <div class="chat-status-pill">
                         <span class="chat-status-dot"></span>
@@ -206,6 +244,34 @@
             </div>
         </div>
     </div>
+
+    <!-- Theme Controller Script -->
+    <script>
+        function setForensicTheme(theme) {
+            if (theme === 'obsidian' || theme === 'sapphire') {
+                theme = 'nebula';
+            }
+            document.documentElement.setAttribute('data-theme', theme);
+            localStorage.setItem('forensic_theme', theme);
+            const labelEl = document.getElementById('current-theme-label');
+            if (labelEl) {
+                const names = {
+                    'nebula': 'Nebula',
+                    'light': 'Light Studio',
+                    'emerald': 'Emerald',
+                    'amber': 'Amber'
+                };
+                labelEl.textContent = names[theme] || 'Theme';
+            }
+        }
+        document.addEventListener('DOMContentLoaded', function() {
+            var current = localStorage.getItem('forensic_theme');
+            if (!current || current === 'obsidian' || current === 'sapphire') {
+                current = 'nebula';
+            }
+            setForensicTheme(current);
+        });
+    </script>
 
     <!-- Chatbot Controller Script -->
     <script src="{{ url_for('static', filename='js/chatbot.js') }}"></script>

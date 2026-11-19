@@ -1,5 +1,5 @@
 """
-Core Intelligent Forensic Chatbot Module for DeepGuard Synthetic Media Detection System.
+Core Intelligent Forensic Chatbot Module for AI-Based Deepfake Detection and Verification System.
 Provides detailed, interactive domain knowledge covering the entire end-to-end workflow:
 1. Registration & Authentication
 2. Media Ingestion & Secure Uploads
@@ -21,7 +21,7 @@ from typing import Dict, List, Any
 class ForensicChatbot:
     """
     Intelligent Assistant providing deep explanations, operational guides,
-    and step-by-step walkthroughs of the DeepGuard Forensic Verification System.
+    and step-by-step walkthroughs of the AI-Based Deepfake Detection and Verification System.
     """
 
     def __init__(self):
@@ -40,8 +40,8 @@ class ForensicChatbot:
     def get_welcome_payload(self) -> Dict[str, Any]:
         """Initial greeting message and quick action chips."""
         greeting = (
-            "👋 **Greetings, Analyst! I am DeepGuard AI Assistant.**\n\n"
-            "I am your dedicated digital forensics guide for the **AI Based Synthetic Media Detection System**.\n\n"
+            "👋 **Greetings, Analyst! I am your AI Forensics Assistant.**\n\n"
+            "I am your dedicated digital forensics guide for the **AI-Based Deepfake Detection and Verification System**.\n\n"
             "I can explain every single part of this platform in detail—from **account registration** and **media ingestion** to **ResNet-18 classification**, **Grad-CAM explainability**, and **cryptographic PDF reporting**.\n\n"
             "💡 *Select a quick prompt below or type your question directly!*"
         )
@@ -70,7 +70,7 @@ class ForensicChatbot:
         ]):
             reply = (
                 "### 🚀 Complete End-to-End System Walkthrough\n\n"
-                "Here is the detailed step-by-step breakdown of how the **DeepGuard Synthetic Media Detection System** operates from user registration to the final cryptographic forensic dossier:\n\n"
+                "Here is the detailed step-by-step breakdown of how the **AI-Based Deepfake Detection and Verification System** operates from user registration to the final cryptographic forensic dossier:\n\n"
                 "---\n\n"
                 "#### 🔹 Step 1: User Registration & Onboarding\n"
                 "- Navigate to the [Registration Portal](/register).\n"
@@ -279,7 +279,7 @@ class ForensicChatbot:
             reply = (
                 "### 🔥 Explainable AI (Grad-CAM) Mechanism\n\n"
                 "Traditional AI models are criticized as uninterpretable 'black boxes'. In criminal justice and digital forensics, ungrounded classifications are legally inadmissible.\n\n"
-                "**DeepGuard uses Grad-CAM (Gradient-weighted Class Activation Mapping)** to visually explain *why* media was classified as real or fake:\n\n"
+                "**Our system uses Grad-CAM (Gradient-weighted Class Activation Mapping)** to visually explain *why* media was classified as real or fake:\n\n"
                 "#### 1. Mathematical Formulation\n"
                 "1. **Forward Pass**: The facial ROI is passed through ResNet-18 to compute class score $y^c$ (Deepfake vs Real).\n"
                 "2. **Backward Hooking**: Gradients of $y^c$ are backpropagated with respect to the activation maps $A^k$ of the final conv layer (`layer4`):\n"
@@ -305,7 +305,7 @@ class ForensicChatbot:
         if any(k in query for k in ["indicators", "metrics", "anomaly", "fft", "noise", "symmetry", "cdti", "threat index", "verdict"]):
             reply = (
                 "### 📊 Forensic Anomaly Indicators & Metrics\n\n"
-                "On the Result Dashboard (`/result/<scan_id>`), DeepGuard presents 5 objective mathematical indicators alongside the raw probability score:\n\n"
+                "On the Result Dashboard (`/result/<scan_id>`), the system presents 5 objective mathematical indicators alongside the raw probability score:\n\n"
                 "1. **Boundary Blending Discontinuity (%)**:\n"
                 "   Measures gradient variance across facial mask contours where deepfake generation algorithms stitch synthesized faces onto donor bodies.\n\n"
                 "2. **High-Frequency Noise Discrepancy (%)**:\n"
@@ -333,7 +333,7 @@ class ForensicChatbot:
         if any(k in query for k in ["pdf", "dossier", "report", "download report", "sha256", "sha-256", "hash", "integrity"]):
             reply = (
                 "### 📄 Cryptographic Forensic PDF Dossier Specification\n\n"
-                "DeepGuard incorporates automated **ReportLab** document compilation (`core/report_gen.py`) to generate courtroom-ready, tamper-evident inspection certificates:\n\n"
+                "The platform incorporates automated **ReportLab** document compilation (`core/report_gen.py`) to generate courtroom-ready, tamper-evident inspection certificates:\n\n"
                 "#### 1. Contents of the PDF Dossier\n"
                 "- **Unique Case Reference**: Formatted as `SMDS-DF-XXXXX`.\n"
                 "- **Cryptographic SHA-256 Checksum**: Computed directly over the ingested raw media file bytes to guarantee cryptographic chain of custody.\n"
@@ -413,7 +413,7 @@ class ForensicChatbot:
         if any(k in query for k in ["database", "mysql", "sqlite", "fallback", "db", "persistence"]):
             reply = (
                 "### 🗄️ Dual-Engine Database Architecture (`db.py`)\n\n"
-                "DeepGuard is designed for enterprise resilience with zero configuration friction:\n\n"
+                "The system is designed for enterprise resilience with zero configuration friction:\n\n"
                 "1. **Zero-Configuration Mode (Default SQLite)**:\n"
                 "   - If no MySQL server is running, the system automatically creates and manages `deepfake_local.db` in the workspace directory.\n"
                 "   - Zero setup required: runs instantly out-of-the-box.\n\n"
@@ -434,25 +434,27 @@ class ForensicChatbot:
         # -------------------------------------------------------------
         # 12. ACADEMIC CREDENTIALS & RESEARCH TEAM
         # -------------------------------------------------------------
-        if any(k in query for k in ["team", "author", "creator", "who made", "sakshi", "ruturani", "gayatri", "kajal", "college", "mcoerc", "guide", "credits", "academic"]):
+        if any(k in query for k in ["team", "author", "creator", "who made", "siddhi", "sakshi", "priyanka", "eshvari", "college", "matoshri", "guide", "credits", "academic"]):
             reply = (
                 "### 🎓 Academic Credentials & Research Team\n\n"
                 "This project was engineered as a Final Year Engineering Dissertation under **Savitribai Phule Pune University (SPPU)**:\n\n"
-                "- **Institution**: Matoshri College of Engineering and Research Centre (MCOERC), Eklahare, Nashik\n"
-                "- **Department**: Department of Artificial Intelligence & Data Science Engineering\n"
+                "- **Institution**: Matoshri College of Engineering and Research Centre, Nashik\n"
+                "- **Department**: Department of Computer Engineering\n"
                 "- **Academic Year**: 2026–2027\n\n"
                 "#### 👩‍💻 Student Research Team\n"
-                "1. **Ruturani Maske** (PRN: `72248390C`)\n"
-                "2. **Gayatri Ahire** (PRN: `72248140D`)\n"
-                "3. **Kajal Kasar** (PRN: `72248336J`)\n"
-                "4. **Sakshi Salve** (PRN: `72248494B`)\n\n"
-                "#### 👨‍🏫 Faculty Leadership & Guidance\n"
-                "- **Project Guide & Head of Department**: **Dr. Ranjit M. Gawande**\n"
-                "- **Project Coordinator**: **Mr. Mahesh T. Dhande**\n\n"
-                "#### 📚 Key Research Inspirations\n"
-                "- *LAA-Net* (CVPR 2024) — Localized Artifact Attention Networks\n"
-                "- *SIDA* (CVPR 2025) — Social Media Deepfake Detection, Localization & Explanation\n"
-                "- *FaceForensics++* (ICCV 2019) — Benchmarking facial manipulation detection."
+                "1. **Siddhi Satish Dandgawal** (PRN: `72322893M`)\n"
+                "2. **Sakshi Vilas Gosavi** (PRN: `72322959H`)\n"
+                "3. **Priyanka Sunil Dargude** (PRN: `72248225G`)\n"
+                "4. **Eshvari Datta Gaikwad** (PRN: `72322924E`)\n\n"
+                "#### 👩‍🏫 Faculty Guidance & Leadership\n"
+                "- **Project Guide**: **Miss P. R. Dholi**\n"
+                "- **Head of Department**: **Dr. S. A. Bhavsar**\n"
+                "- **Principal**: **Dr. G. K. Kharate**\n\n"
+                "#### 📚 Key Research Architecture\n"
+                "- *Deep Learning*: ResNet-18 Deep Convolutional Backbone\n"
+                "- *Explainable AI*: Gradient-weighted Class Activation Mapping (Grad-CAM)\n"
+                "- *Facial Localization*: MTCNN Automated Crop & Alignment\n"
+                "- *Forensic Indicators*: 2D FFT Spectral & Boundary Discontinuity Analysis"
             )
             suggestions = [
                 "🚀 Show full system walkthrough",
@@ -465,9 +467,9 @@ class ForensicChatbot:
         # 13. DEFAULT FALLBACK / INTELLIGENT HELP
         # -------------------------------------------------------------
         reply = (
-            f"### 🔍 DeepGuard AI Forensic Assistant\n\n"
+            f"### 🔍 AI Forensics Assistant\n\n"
             f"You asked: *\"{message}\"*\n\n"
-            "I can assist you with any phase of the **AI Synthetic Media Detection System**. Here are the primary areas you can explore:\n\n"
+            "I can assist you with any phase of the **AI-Based Deepfake Detection and Verification System**. Here are the primary areas you can explore:\n\n"
             "1. **🚀 Complete Step-by-Step Workflow**: From user registration to media scan, model prediction, and PDF export.\n"
             "2. **👤 Account Registration & Login**: How authentication and password hashing (PBKDF2:SHA256) work.\n"
             "3. **🔬 Media Scanning**: Supported images/videos, drag-and-drop, and payload security.\n"

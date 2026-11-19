@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}Admin Control Center | Ai Based Synthetic Media Detection System{% endblock %}
+{% block title %}Admin Control Center | AI-Based Deepfake Detection and Verification System{% endblock %}
 
 {% block content %}
 <div class="container-fluid px-lg-5">
@@ -24,7 +24,7 @@
     <!-- KPI Telemetry Cards -->
     <div class="row g-3 mb-4">
         <div class="col-md-6 col-lg-3">
-            <div class="forensic-card p-3 border-info-subtle">
+            <div class="forensic-card p-3" style="border-top: 3px solid var(--cyan-primary);">
                 <div class="d-flex justify-content-between align-items-center">
                     <div>
                         <div class="text-secondary small font-monospace">TOTAL SCANS</div>
@@ -37,7 +37,7 @@
         </div>
 
         <div class="col-md-6 col-lg-3">
-            <div class="forensic-card p-3 border-danger-subtle">
+            <div class="forensic-card p-3" style="border-top: 3px solid var(--rose-danger);">
                 <div class="d-flex justify-content-between align-items-center">
                     <div>
                         <div class="text-secondary small font-monospace">DEEPFAKES FLAGGED</div>
@@ -50,7 +50,7 @@
         </div>
 
         <div class="col-md-6 col-lg-3">
-            <div class="forensic-card p-3 border-success-subtle">
+            <div class="forensic-card p-3" style="border-top: 3px solid var(--emerald-safe);">
                 <div class="d-flex justify-content-between align-items-center">
                     <div>
                         <div class="text-secondary small font-monospace">AUTHENTIC MEDIA</div>
@@ -62,20 +62,18 @@
             </div>
         </div>
 
-        <!-- [FEATURE COMING SOON] Incident complaints card temporarily disabled for future release
         <div class="col-md-6 col-lg-3">
-            <div class="forensic-card p-3 border-warning-subtle">
+            <div class="forensic-card p-3" style="border-top: 3px solid #8b5cf6;">
                 <div class="d-flex justify-content-between align-items-center">
                     <div>
-                        <div class="text-secondary small font-monospace">INCIDENT COMPLAINTS</div>
-                        <h3 class="fw-bold mb-0 text-warning">{{ stats.pending_complaints }} <span class="fs-6 text-muted">/ {{ stats.total_complaints }}</span></h3>
+                        <div class="text-secondary small font-monospace">NEURAL ENGINE</div>
+                        <h3 class="fw-bold mb-0 text-light" style="font-size: 1.45rem;">ResNet-18</h3>
                     </div>
-                    <div class="fs-2 text-warning"><i class="bi bi-envelope-exclamation-fill"></i></div>
+                    <div class="fs-2" style="color: #a78bfa;"><i class="bi bi-cpu-fill"></i></div>
                 </div>
-                <div class="mt-2 text-muted small">Pending legal review</div>
+                <div class="mt-2 text-muted small">Layer-4 Grad-CAM Operational</div>
             </div>
         </div>
-        -->
     </div>
 
     <!-- Admin Master Tabs -->

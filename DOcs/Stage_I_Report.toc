@@ -1,127 +1,45 @@
-\contentsline {chapter}{List of Figures}{vii}{chapter*.1}%
-\contentsline {chapter}{List of Tables}{ix}{chapter*.2}%
-\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.4}%
-\contentsline {section}{\numberline {1.1}Problem Definition}{2}{section.5}%
-\contentsline {section}{\numberline {1.2}Objective}{2}{section.6}%
-\contentsline {section}{\numberline {1.3}Project Scope}{3}{section.12}%
-\contentsline {section}{\numberline {1.4}Hypothesis}{4}{section.13}%
-\contentsline {section}{\numberline {1.5}Dependency}{4}{section.16}%
-\contentsline {section}{\numberline {1.6}Strategy Plan to Solve Problem}{5}{section.17}%
-\contentsline {chapter}{\numberline {2}Literature Survey}{7}{chapter.24}%
-\contentsline {section}{\numberline {2.1}Table of Related Papers Referred}{7}{section.25}%
-\contentsline {subsection}{\numberline {2.1.1}Paper Name 1: LAA-Net (2024)}{8}{subsection.27}%
-\contentsline {subsection}{\numberline {2.1.2}Contribution of Paper 1}{9}{subsection.28}%
-\contentsline {subsection}{\numberline {2.1.3}Paper Name 2: SIDA (2025)}{9}{subsection.29}%
-\contentsline {subsection}{\numberline {2.1.4}Contribution of Paper 2}{9}{subsection.30}%
-\contentsline {subsection}{\numberline {2.1.5}Paper Name 3: Hybrid BoVW and Multi-CNN Feature Fusion (2026)}{10}{subsection.31}%
-\contentsline {subsection}{\numberline {2.1.6}Contribution of Paper 3}{10}{subsection.32}%
-\contentsline {section}{\numberline {2.2}Existing System}{10}{section.33}%
-\contentsline {section}{\numberline {2.3}Drawbacks of Existing System}{11}{section.38}%
-\contentsline {section}{\numberline {2.4}Future Work in Existing System (in all scenarios)}{11}{section.39}%
-\contentsline {chapter}{\numberline {3}Requirement Analysis}{13}{chapter.45}%
-\contentsline {section}{\numberline {3.1}Requirement Feature of System}{13}{section.46}%
-\contentsline {section}{\numberline {3.2}Hardware Requirements}{14}{section.56}%
-\contentsline {section}{\numberline {3.3}Software Requirements}{15}{section.58}%
-\contentsline {section}{\numberline {3.4}External Interface Requirements}{16}{section.60}%
-\contentsline {section}{\numberline {3.5}Nonfunctional Requirements}{17}{section.65}%
-\contentsline {subsection}{\numberline {3.5.1}Performance Requirements}{17}{subsection.66}%
-\contentsline {subsection}{\numberline {3.5.2}Safety Requirements}{17}{subsection.67}%
-\contentsline {subsection}{\numberline {3.5.3}Security Requirements}{17}{subsection.68}%
-\contentsline {subsection}{\numberline {3.5.4}Software Quality Attributes}{18}{subsection.69}%
-\contentsline {subsection}{\numberline {3.5.5}Requirements for Reuse of Code}{18}{subsection.70}%
-\contentsline {subsection}{\numberline {3.5.6}Other Requirements (if any..)}{19}{subsection.71}%
-\contentsline {chapter}{\numberline {4}System Architecture}{20}{chapter.72}%
-\contentsline {section}{\numberline {4.1}Proposed System}{20}{section.73}%
-\contentsline {section}{\numberline {4.2}System Architecture}{21}{section.74}%
-\contentsline {section}{\numberline {4.3}System Working}{23}{section.80}%
-\contentsline {section}{\numberline {4.4}Modules (Modular Breakdown Structure)}{24}{section.93}%
-\contentsline {subsection}{\numberline {4.4.1}Module 1: User Management and Authentication Module}{24}{subsection.94}%
-\contentsline {subsection}{\numberline {4.4.2}Module 2: Image Ingestion and Preprocessing Module}{24}{subsection.95}%
-\contentsline {subsection}{\numberline {4.4.3}Module 3: Facial Landmark Detection and ROI Extraction Module}{24}{subsection.96}%
-\contentsline {subsection}{\numberline {4.4.4}Module 4: Deep Learning Classification and Confidence Scoring Module}{24}{subsection.97}%
-\contentsline {subsection}{\numberline {4.4.5}Module 5: Explainable AI (XAI) and Grad-CAM Heatmap Module}{25}{subsection.98}%
-\contentsline {subsection}{\numberline {4.4.6}Module 6: Result Visualization and Dashboard Module}{25}{subsection.99}%
-\contentsline {subsection}{\numberline {4.4.7}Module 7: Historical Auditing and Database Persistence Module}{25}{subsection.100}%
-\contentsline {subsection}{\numberline {4.4.8}Module 8: Forensic Report Generation Module}{25}{subsection.101}%
-\contentsline {subsection}{\numberline {4.4.9}Module 9: Administrative Oversight and Analytics Module}{25}{subsection.102}%
-\contentsline {chapter}{\numberline {5}Algorithm Study}{26}{chapter.103}%
-\contentsline {section}{\numberline {5.1}Algorithm I: Deep Convolutional Facial Forgery Classification}{26}{section.104}%
-\contentsline {subsection}{\numberline {5.1.1}Input}{26}{subsection.105}%
-\contentsline {subsection}{\numberline {5.1.2}Output}{27}{subsection.106}%
-\contentsline {subsection}{\numberline {5.1.3}Process}{27}{subsection.107}%
-\contentsline {subsection}{\numberline {5.1.4}Complexity}{28}{subsection.119}%
-\contentsline {subsection}{\numberline {5.1.5}Efficiency}{28}{subsection.121}%
-\contentsline {section}{\numberline {5.2}Algorithm II: Grad-CAM Visual Artifact Localization}{28}{section.122}%
-\contentsline {subsection}{\numberline {5.2.1}Input}{28}{subsection.123}%
-\contentsline {subsection}{\numberline {5.2.2}Output}{29}{subsection.124}%
-\contentsline {subsection}{\numberline {5.2.3}Process}{29}{subsection.125}%
-\contentsline {subsection}{\numberline {5.2.4}Complexity}{30}{subsection.138}%
-\contentsline {subsection}{\numberline {5.2.5}Efficiency}{30}{subsection.139}%
-\contentsline {section}{\numberline {5.3}Mathematical Model}{30}{section.140}%
-\contentsline {subsection}{\numberline {5.3.1}System Formal Tuple}{31}{subsection.141}%
-\contentsline {subsection}{\numberline {5.3.2}Optimization Loss Formulation}{32}{subsection.149}%
-\contentsline {section}{\numberline {5.4}Feasibility Study (P, NP, NP-Complete and NP-Hard Analysis)}{32}{section.152}%
-\contentsline {subsection}{\numberline {5.4.1}Deterministic Polynomial Time Class (P)}{32}{subsection.153}%
-\contentsline {subsection}{\numberline {5.4.2}Nondeterministic Polynomial Time Class (NP)}{33}{subsection.155}%
-\contentsline {subsection}{\numberline {5.4.3}NP-Hardness Analysis of Global Neural Network Training}{33}{subsection.157}%
-\contentsline {subsection}{\numberline {5.4.4}Practical Heuristic Feasibility}{33}{subsection.159}%
-\contentsline {chapter}{\numberline {6}System Design}{35}{chapter.160}%
-\contentsline {section}{\numberline {6.1}DFD Level I}{35}{section.161}%
-\contentsline {section}{\numberline {6.2}DFD Level II}{36}{section.163}%
-\contentsline {section}{\numberline {6.3}DFD Level III}{37}{section.165}%
-\contentsline {section}{\numberline {6.4}Control Flow Diagram (CFD)}{37}{section.167}%
-\contentsline {section}{\numberline {6.5}Entity-Relationship (E-R) Diagram}{38}{section.169}%
-\contentsline {section}{\numberline {6.6}UML Diagrams}{40}{section.171}%
-\contentsline {subsection}{\numberline {6.6.1}Use Case Diagram}{40}{subsection.172}%
-\contentsline {subsection}{\numberline {6.6.2}Activity Diagram}{41}{subsection.174}%
-\contentsline {subsection}{\numberline {6.6.3}Class Diagram}{42}{subsection.176}%
-\contentsline {subsection}{\numberline {6.6.4}Object Diagram}{42}{subsection.178}%
-\contentsline {subsection}{\numberline {6.6.5}State Machine Diagram}{43}{subsection.180}%
-\contentsline {subsection}{\numberline {6.6.6}Sequence Diagram}{43}{subsection.182}%
-\contentsline {subsection}{\numberline {6.6.7}Communication Diagram}{43}{subsection.184}%
-\contentsline {subsection}{\numberline {6.6.8}Component Diagram}{44}{subsection.186}%
-\contentsline {subsection}{\numberline {6.6.9}Package Diagram}{44}{subsection.188}%
-\contentsline {subsection}{\numberline {6.6.10}Deployment Diagram}{45}{subsection.190}%
-\contentsline {chapter}{\numberline {7}System Implementation}{46}{chapter.192}%
-\contentsline {section}{\numberline {7.1}Technical Specification}{46}{section.193}%
-\contentsline {subsection}{\numberline {7.1.1}Platform}{46}{subsection.194}%
-\contentsline {subsection}{\numberline {7.1.2}Programming Language}{47}{subsection.195}%
-\contentsline {subsection}{\numberline {7.1.3}Framework}{47}{subsection.196}%
-\contentsline {subsection}{\numberline {7.1.4}Development Tools}{48}{subsection.197}%
-\contentsline {subsection}{\numberline {7.1.5}Database}{48}{subsection.198}%
-\contentsline {subsection}{\numberline {7.1.6}Other Tools Required}{49}{subsection.199}%
-\contentsline {section}{\numberline {7.2}Software Development Life Cycle (SDLC)}{49}{section.200}%
-\contentsline {section}{\numberline {7.3}System Implementation Plan}{51}{section.208}%
-\contentsline {subsection}{\numberline {7.3.1}Risk Management}{51}{subsection.210}%
-\contentsline {chapter}{\numberline {8}Expected Results}{53}{chapter.212}%
-\contentsline {section}{\numberline {8.1}Experiments need to conduct for analysis}{53}{section.213}%
-\contentsline {subsection}{\numberline {8.1.1}Benchmark Dataset Descriptions}{54}{subsection.218}%
-\contentsline {subsection}{\numberline {8.1.2}Standardized Preprocessing Protocol}{54}{subsection.219}%
-\contentsline {subsection}{\numberline {8.1.3}Expected output 1 (Theory + Graph)}{55}{subsection.224}%
-\contentsline {subsubsection}{Theoretical Performance Metrics}{55}{subsubsection*.225}%
-\contentsline {subsubsection}{Graphical Visualizations}{56}{subsubsection*.232}%
-\contentsline {subsection}{\numberline {8.1.4}Analysis}{57}{subsection.236}%
-\contentsline {subsubsection}{Algorithmic Superiority \& Feature Discrimination}{57}{subsubsection*.237}%
-\contentsline {subsubsection}{Error Distribution Analysis}{58}{subsubsection*.238}%
-\contentsline {subsubsection}{Computational Complexity \& Real-Time Latency Profile}{58}{subsubsection*.239}%
-\contentsline {section}{\numberline {8.2}Final Analysis}{59}{section.241}%
-\contentsline {subsection}{\numberline {8.2.1}Cross-Dataset Generalization Analysis}{60}{subsection.243}%
-\contentsline {subsection}{\numberline {8.2.2}Forensic Explainability Validation}{60}{subsection.245}%
-\contentsline {chapter}{\numberline {9}Applications}{61}{chapter.246}%
-\contentsline {section}{\numberline {9.1}Advantages (Theory + Graph)}{61}{section.247}%
-\contentsline {subsection}{\numberline {9.1.1}Theoretical Foundations of System Advantages}{61}{subsection.248}%
-\contentsline {subsection}{\numberline {9.1.2}Comparative Graphical Advantage Evaluation}{63}{subsection.255}%
-\contentsline {section}{\numberline {9.2}Limitation}{64}{section.257}%
-\contentsline {section}{\numberline {9.3}Applications}{65}{section.263}%
-\contentsline {subsubsection}{Social Media Platforms \& Automated Content Moderation}{66}{subsubsection*.265}%
-\contentsline {subsubsection}{Broadcast Journalism, Media Agencies \& Fact-Checking Organizations}{66}{subsubsection*.266}%
-\contentsline {subsubsection}{Law Enforcement, Cybercrime Investigation \& Judicial Evidence Admissibility}{66}{subsubsection*.267}%
-\contentsline {subsubsection}{Banking, FinTech \& Biometric Video-KYC Authentication}{67}{subsubsection*.268}%
-\contentsline {subsubsection}{National Defense, Intelligence \& Counter-Disinformation Operations}{67}{subsubsection*.269}%
-\contentsline {chapter}{\numberline {10}Conclusion}{68}{chapter.270}%
-\contentsline {section}{\numberline {10.1}Summary of Stage-I Work}{68}{section.271}%
-\contentsline {section}{\numberline {10.2}Future Work for Stage-II}{69}{section.277}%
-\contentsline {chapter}{Appendix}{71}{chapter*.283}%
-\contentsline {section}{Appendix A: Stage I Assignments}{71}{section*.284}%
-\contentsline {section}{Appendix B: Research Publications and Certifications}{72}{table.caption.285}%
-\contentsline {chapter}{References}{74}{chapter*.288}%
+\contentsline {chapter}{Certificate}{i}{Doc-Start}%
+\contentsline {chapter}{Acknowledgement}{ii}{Doc-Start}%
+\contentsline {chapter}{Abstract}{iii}{Doc-Start}%
+\contentsline {chapter}{LIST OF FIGURES}{vi}{Doc-Start}%
+\contentsline {chapter}{LIST OF TABLES}{vii}{Doc-Start}%
+\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Overview}{1}{section.2}%
+\contentsline {section}{\numberline {1.2}Motivation and Need}{2}{section.3}%
+\contentsline {section}{\numberline {1.3}Problem Statement}{3}{section.7}%
+\contentsline {section}{\numberline {1.4}Objectives}{3}{section.8}%
+\contentsline {section}{\numberline {1.5}Organization of Report}{4}{section.15}%
+\contentsline {chapter}{\numberline {2}Literature Survey}{5}{chapter.16}%
+\contentsline {section}{\numberline {2.1}Current Market Survey of Existing Solutions}{5}{section.17}%
+\contentsline {section}{\numberline {2.2}Survey of Related Research Literature}{6}{section.19}%
+\contentsline {section}{\numberline {2.3}Technological Approaches for Proposed System}{6}{section.21}%
+\contentsline {section}{\numberline {2.4}Identification of Research Gaps}{6}{section.23}%
+\contentsline {chapter}{\numberline {3}Software Requirement Specification}{9}{chapter.28}%
+\contentsline {section}{\numberline {3.1}System Features}{9}{section.29}%
+\contentsline {section}{\numberline {3.2}Hardware and Software Requirements}{10}{section.39}%
+\contentsline {subsection}{\numberline {3.2.1}Hardware Requirements}{10}{subsection.40}%
+\contentsline {subsection}{\numberline {3.2.2}Software Requirements}{11}{subsection.42}%
+\contentsline {section}{\numberline {3.3}Functional Requirements}{11}{section.44}%
+\contentsline {section}{\numberline {3.4}Non-Functional Requirements}{12}{section.45}%
+\contentsline {section}{\numberline {3.5}Project Completion Timeline Chart}{13}{section.46}%
+\contentsline {chapter}{\numberline {4}System Design}{14}{chapter.49}%
+\contentsline {section}{\numberline {4.1}System Architecture}{14}{section.50}%
+\contentsline {section}{\numberline {4.2}Data Flow Diagrams}{15}{section.52}%
+\contentsline {subsection}{\numberline {4.2.1}DFD Level 0: Context Diagram}{15}{subsection.53}%
+\contentsline {subsection}{\numberline {4.2.2}DFD Level 1: Detailed Functional Data Flow}{16}{subsection.55}%
+\contentsline {subsection}{\numberline {4.2.3}DFD Level 2: Core Preprocessing and Inference Subsystem}{17}{subsection.57}%
+\contentsline {section}{\numberline {4.3}UML Diagrams}{18}{section.59}%
+\contentsline {subsection}{\numberline {4.3.1}Use Case Diagram}{18}{subsection.60}%
+\contentsline {subsection}{\numberline {4.3.2}Sequence Diagram}{19}{subsection.62}%
+\contentsline {subsection}{\numberline {4.3.3}Class Diagram}{20}{subsection.64}%
+\contentsline {subsection}{\numberline {4.3.4}Activity Diagrams}{21}{subsection.66}%
+\contentsline {section}{\numberline {4.4}Summary}{22}{section.69}%
+\contentsline {chapter}{\numberline {5}Prototype Model Of Project}{23}{chapter.70}%
+\contentsline {section}{\numberline {5.1}Landing Page and Media Authentication Console}{23}{section.71}%
+\contentsline {section}{\numberline {5.2}Analyst Portal and Authentication Gateway}{24}{section.73}%
+\contentsline {section}{\numberline {5.3}Forensic Laboratory Administration and Triage Panel}{25}{section.75}%
+\contentsline {section}{\numberline {5.4}Verification Audit Trail and Detection History}{26}{section.77}%
+\contentsline {section}{\numberline {5.5}Forensic Analysis Dossier and Explainable AI (Grad-CAM) Visual Evidence}{27}{section.79}%
+\contentsline {chapter}{\numberline {6}Conclusion}{28}{chapter.81}%
+\contentsline {section}{\numberline {6.1}Future Work for Stage-II}{28}{section.82}%
+\contentsline {chapter}{References}{29}{chapter*.88}%
