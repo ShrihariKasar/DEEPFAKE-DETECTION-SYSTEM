@@ -1,52 +1,69 @@
 {% extends "base.html" %}
 
-{% block title %}Register Account | Ai Based Synthetic Media Detection System{% endblock %}
+{% block title %}Register Account | AI-Based Deepfake Detection and Verification System{% endblock %}
 
 {% block content %}
-<div class="container py-4">
+<div class="container py-5">
     <div class="row justify-content-center">
-        <div class="col-md-6 col-lg-5">
-            <div class="forensic-card">
+        <div class="col-md-7 col-lg-6">
+            <div class="forensic-card p-4 p-md-5">
                 <div class="text-center mb-4">
-                    <div class="brand-logo-icon mx-auto mb-2" style="width: 44px; height: 44px; font-size: 1.35rem;">
+                    <div class="brand-logo-icon mx-auto mb-3" style="width: 52px; height: 52px; font-size: 1.5rem;">
                         <i class="bi bi-person-plus-fill text-white"></i>
                     </div>
-                    <div class="forensic-header-tag">PERSONNEL ONBOARDING</div>
-                    <h3 class="fw-bold mb-1">Create Forensic Account</h3>
+                    <div class="forensic-header-tag"><i class="bi bi-person-badge-fill me-1"></i> PERSONNEL ONBOARDING</div>
+                    <h3 class="fw-bold mb-1" style="letter-spacing: -0.01em;">Create Forensic Account</h3>
                     <p class="text-secondary small">Register to track case history and generate signed dossiers</p>
                 </div>
 
                 <form method="POST" action="{{ url_for('register') }}">
-                    <div class="mb-3">
-                        <label class="form-label text-secondary small fw-semibold">Full Legal Name</label>
-                        <input type="text" name="full_name" class="forensic-input" placeholder="e.g. Dr. Jane Doe" required>
-                    </div>
-
-                    <div class="mb-3">
-                        <label class="form-label text-secondary small fw-semibold">Username</label>
-                        <input type="text" name="username" class="forensic-input" placeholder="e.g. jdoe_analyst" required>
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label text-secondary small fw-semibold">Full Legal Name</label>
+                            <div class="position-relative">
+                                <input type="text" name="full_name" class="forensic-input ps-5" placeholder="e.g. Dr. Jane Doe" required>
+                                <i class="bi bi-card-text position-absolute text-muted" style="left: 16px; top: 50%; transform: translateY(-50%); font-size: 1.1rem;"></i>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label text-secondary small fw-semibold">Username</label>
+                            <div class="position-relative">
+                                <input type="text" name="username" class="forensic-input ps-5" placeholder="e.g. jdoe_analyst" required>
+                                <i class="bi bi-person position-absolute text-muted" style="left: 16px; top: 50%; transform: translateY(-50%); font-size: 1.1rem;"></i>
+                            </div>
+                        </div>
                     </div>
 
                     <div class="mb-3">
                         <label class="form-label text-secondary small fw-semibold">Official Email Address</label>
-                        <input type="email" name="email" class="forensic-input" placeholder="e.g. jdoe@forensics.org" required>
+                        <div class="position-relative">
+                            <input type="email" name="email" class="forensic-input ps-5" placeholder="e.g. jdoe@forensics.org" required>
+                            <i class="bi bi-envelope position-absolute text-muted" style="left: 16px; top: 50%; transform: translateY(-50%); font-size: 1.1rem;"></i>
+                        </div>
                     </div>
 
-                    <div class="mb-3">
-                        <label class="form-label text-secondary small fw-semibold">Password (Min. 6 characters)</label>
-                        <input type="password" name="password" class="forensic-input" placeholder="Create strong password" required minlength="6">
-                    </div>
-
-                    <div class="mb-4">
-                        <label class="form-label text-secondary small fw-semibold">Confirm Password</label>
-                        <input type="password" name="confirm_password" class="forensic-input" placeholder="Repeat password" required minlength="6">
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <label class="form-label text-secondary small fw-semibold">Password (Min. 6 chars)</label>
+                            <div class="position-relative">
+                                <input type="password" name="password" class="forensic-input ps-5" placeholder="Create password" required minlength="6">
+                                <i class="bi bi-lock position-absolute text-muted" style="left: 16px; top: 50%; transform: translateY(-50%); font-size: 1.1rem;"></i>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label text-secondary small fw-semibold">Confirm Password</label>
+                            <div class="position-relative">
+                                <input type="password" name="confirm_password" class="forensic-input ps-5" placeholder="Repeat password" required minlength="6">
+                                <i class="bi bi-shield-check position-absolute text-muted" style="left: 16px; top: 50%; transform: translateY(-50%); font-size: 1.1rem;"></i>
+                            </div>
+                        </div>
                     </div>
 
                     <button type="submit" class="btn btn-forensic-primary w-100 justify-content-center py-2 mb-3">
                         <i class="bi bi-check2-circle me-1"></i> Register Profile
                     </button>
 
-                    <div class="text-center text-secondary small">
+                    <div class="text-center text-secondary small pt-2">
                         Already have an account? 
                         <a href="{{ url_for('login') }}" class="text-info fw-semibold text-decoration-none">Sign In Here</a>
                     </div>

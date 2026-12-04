@@ -1,7 +1,7 @@
-# 🛡️ AI DeepGuard — Deepfake Detection & Digital Forensics System
+# 🛡️ AI-Based Deepfake Detection and Verification System
 
 <p align="center">
-  <img src="DOcs/deepfake.png" alt="AI DeepGuard Detection Banner" width="700"/>
+  <img src="DOcs/deepfake.png" alt="AI-Based Deepfake Detection and Verification System Banner" width="700"/>
 </p>
 
 <p align="center">
@@ -57,9 +57,9 @@ python app.py
 
 The rapid democratization of generative artificial intelligence and diffusion models has made the creation of hyper-realistic facial manipulations (*deepfakes*) accessible to bad actors. These fabrications pose severe threats to biometric security, identity authenticity, judicial proceedings, and public trust.
 
-**AI DeepGuard Detection** is an enterprise-grade digital forensic verification platform designed to ingest suspicious multimedia (images and video streams), detect generative facial synthesis, generate localized heatmaps exposing manipulation artifacts, and produce cryptographically verifiable chain-of-custody forensic reports.
+**AI-Based Deepfake Detection and Verification System** is an enterprise-grade digital forensic verification platform designed to ingest suspicious multimedia (images and video streams), detect generative facial synthesis, generate localized heatmaps exposing manipulation artifacts, and produce cryptographically verifiable chain-of-custody forensic reports.
 
-Unlike black-box classifiers that output a raw score with no transparency, AI DeepGuard integrates **Explainable AI (XAI) via Grad-CAM**, allowing cyber investigators, digital forensics experts, and academic researchers to visually trace the exact facial boundaries, blending discontinuities, and texture warping that led to the model's verdict.
+Unlike black-box classifiers that output a raw score with no transparency, the system integrates **Explainable AI (XAI) via Grad-CAM**, allowing cyber investigators, digital forensics experts, and academic researchers to visually trace the exact facial boundaries, blending discontinuities, and texture warping that led to the model's verdict.
 
 ---
 
@@ -147,7 +147,7 @@ flowchart TD
 
 Traditional CNN detectors suffer from the *"black-box"* dilemma: they classify media without justifying their decision. In digital forensics and legal testimony, unexplained predictions are inadmissible.
 
-AI DeepGuard implements **Gradient-weighted Class Activation Mapping (Grad-CAM)**:
+The system implements **Gradient-weighted Class Activation Mapping (Grad-CAM)**:
 
 $$L_{\text{Grad-CAM}}^c = \text{ReLU}\left(\sum_k \alpha_k^c A^k\right)$$
 
@@ -162,7 +162,7 @@ $$\alpha_k^c = \frac{1}{Z} \sum_{i} \sum_{j} \frac{\partial y^c}{\partial A_{i,j
 
 ## 📚 Research Foundations & Citations
 
-The architecture and methodology of AI DeepGuard are inspired by and aligned with recent benchmark literature in digital media forensics:
+The architecture and methodology of the system are inspired by and aligned with recent benchmark literature in digital media forensics:
 
 1. **LAA-Net (CVPR 2024)**  
    *Nguyen et al.* — *"LAA-Net: Localized Artifact Attention Network for Quality-Agnostic and Generalizable Deepfake Detection"*, IEEE/CVF CVPR 2024.  
@@ -223,7 +223,7 @@ DEEPFAKE-DETECTION-SYSTEM/
 │   └── real.jpg, real_1.jpg...         # Verified authentic test samples
 │
 ├── DOcs/                               # Research Papers, LaTeX Docs & Presentation
-│   ├── AI DeepGuard Detection.pptx     # Comprehensive project presentation slides
+│   ├── BE deepfake FinalYear.pptx     # Comprehensive project presentation slides
 │   ├── Working&Papers explained.pdf    # Complete theoretical breakdown & viva guide
 │   ├── Synopsis (2).pdf                # Academic project dissertation synopsis
 │   ├── deepfake.tex                    # LaTeX research documentation
@@ -337,7 +337,7 @@ The system automatically initializes default accounts upon first launch:
 
 ## 🗄️ Database Configuration
 
-AI DeepGuard features an **intelligent dual-engine database layer** in [`db.py`](file:///s:/GitHub_NEW/DEEPFAKE-DETECTION-By-Sakshi/db.py):
+The system features an **intelligent dual-engine database layer** in [`db.py`](file:///s:/GitHub_NEW/Projects/DEEPFAKE-DETECTION-By-Priyanka/db.py):
 
 ### 1. Zero-Configuration Mode (Default: SQLite)
 - No database installation required.
@@ -386,8 +386,8 @@ To run with an enterprise MySQL instance:
   - Side-by-side visual exhibits (Original vs. Extracted Face vs. Grad-CAM Overlay)
   - Quantitative anomaly tables and expert summary
 
-### 5. Using the DeepGuard AI Assistant Chatbot
-- Click the glowing **DeepGuard AI** floating launcher in the bottom right corner of any page.
+### 5. Using the AI Forensics Assistant Chatbot
+- Click the glowing floating launcher in the bottom right corner of any page.
 - Choose from preset quick prompt chips (e.g. *🚀 Full System Walkthrough*, *👤 Registration & Login*, *🔬 Media Scanning*, *🧠 ResNet-18 & Grad-CAM*, *📄 PDF Dossier*, *🛡️ Admin Panel*).
 - Ask any freeform questions in natural language to receive detailed step-by-step guidance, code breakdowns, and direct navigation links.
 
@@ -430,32 +430,33 @@ Generated PDF dossiers conform to digital forensics reporting standards:
 
 This project was conceived and developed as a Final Year Engineering Dissertation under **Savitribai Phule Pune University (SPPU)**:
 
-- **Institution**: Matoshri College of Engineering and Research Centre (MCOERC), Eklahare, Nashik
-- **Department**: Department of Artificial Intelligence & Data Science Engineering
+- **Institution**: Matoshri College of Engineering and Research Centre, Nashik
+- **Department**: Department of Computer Engineering
 - **Academic Year**: 2026–2027
 
 ### Student Research Team:
-1. **Ruturani Maske** (PRN: `72248390C`)
-2. **Gayatri Ahire** (PRN: `72248140D`)
-3. **Kajal Kasar** (PRN: `72248336J`)
-4. **Sakshi Salve** (PRN: `72248494B`)
+1. **Siddhi Satish Dandgawal** (PRN: `72322893M`)
+2. **Sakshi Vilas Gosavi** (PRN: `72322959H`)
+3. **Priyanka Sunil Dargude** (PRN: `72248225G`)
+4. **Eshvari Datta Gaikwad** (PRN: `72322924E`)
 
 ### Faculty Guidance & Leadership:
-- **Project Guide & Head of Department**: **Dr. Ranjit M. Gawande**
-- **Project Coordinator**: **Mr. Mahesh T. Dhande**
+- **Project Guide**: **Miss P. R. Dholi**
+- **Head of Department**: **Dr. S. A. Bhavsar**
+- **Principal**: **Dr. G. K. Kharate**
 
 ---
 
 ## ⚠️ Disclaimer & License
 
 ### Forensic & Legal Disclaimer
-> **Notice**: AI DeepGuard is developed for academic, security research, and preliminary forensic assessment purposes. While the model achieves high empirical accuracy on benchmark datasets, deepfake detection is an adversarial and evolving field. Predictions and confidence scores generated by this software should serve as decision-support indicators and should not be used as sole conclusive legal proof in judicial trials without corroborative multi-factor forensic examination.
+> **Notice**: The AI-Based Deepfake Detection and Verification System is developed for academic, security research, and preliminary forensic assessment purposes. While the model achieves high empirical accuracy on benchmark datasets, deepfake detection is an adversarial and evolving field. Predictions and confidence scores generated by this software should serve as decision-support indicators and should not be used as sole conclusive legal proof in judicial trials without corroborative multi-factor forensic examination.
 
 ### License
-This project is licensed under the terms of the GNU General Public License v3.0 — see the [LICENSE](file:///s:/GitHub_NEW/DEEPFAKE-DETECTION-By-Sakshi/LICENSE) file for details.
+This project is licensed under the terms of the GNU General Public License v3.0.
 
 ---
 
 <p align="center">
-  <strong>Developed with ❤️ by the AI DeepGuard Research Team (Department of AI & DS, MCOERC)</strong>
+  <strong>Developed with ❤️ by the AI-Based Deepfake Detection and Verification Research Team (Department of Computer Engineering, MCOERC)</strong>
 </p>

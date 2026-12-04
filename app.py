@@ -1,5 +1,5 @@
 """
-Ai Based Synthetic Media Detection System - Deepfake Detection & Verification System.
+AI-Based Deepfake Detection and Verification System.
 Integrates all 12 Architectural Modules:
 1. User Authentication
 2. Image & Media Upload
@@ -445,7 +445,7 @@ def api_chat():
     except Exception as e:
         return jsonify({
             'status': 'error',
-            'reply': f"An error occurred while consulting the DeepGuard AI Assistant: {str(e)}",
+            'reply': f"An error occurred while consulting the AI-Based Deepfake Detection Assistant: {str(e)}",
             'suggestions': chatbot_engine.default_suggestions
         }), 500
 

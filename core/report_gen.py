@@ -100,8 +100,8 @@ def generate_pdf_report(scan_id, uploads_dir="uploads", reports_dir="reports"):
     story = []
 
     # 1. Header & Organization Banner
-    story.append(Paragraph("Ai Based Synthetic Media Detection System LABORATORY", title_style))
-    story.append(Paragraph("DIGITAL MEDIA AUTHENTICATION & DEEPFAKE INVESTIGATION DOSSIER", subtitle_style))
+    story.append(Paragraph("AI-BASED DEEPFAKE DETECTION AND VERIFICATION SYSTEM", title_style))
+    story.append(Paragraph("DIGITAL MEDIA AUTHENTICATION & FORENSIC INVESTIGATION DOSSIER", subtitle_style))
     story.append(Spacer(1, 10))
     story.append(HRFlowable(width="100%", thickness=1.5, color=colors.HexColor('#0284c7'), spaceAfter=12))
 
