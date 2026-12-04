@@ -77,17 +77,23 @@
     {0.5ex}
     {\LARGE}
 
+\titlespacing*{\chapter}{0pt}{-32pt}{12pt}
+
 \titleformat{\section}
     {\normalfont\large\bfseries}
     {\thesection}
     {1em}
     {}
 
+\titlespacing*{\section}{0pt}{10pt}{3pt}
+
 \titleformat{\subsection}
     {\normalfont\normalsize\bfseries}
     {\thesubsection}
     {1em}
     {}
+
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
 
 \setstretch{1.25}
 \setlength{\parindent}{0pt}
@@ -197,26 +203,34 @@ Ahire Gayatri & Kasar Kajal
 \vspace{0.25cm}
 \noindent {\small Date: \hspace{0.4cm} / \hspace{0.4cm} / 2026}
 
-\vspace{0.7cm}
-\noindent
-\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}cc}
+\vspace{0.6cm}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}p{6.2cm}>{\centering\arraybackslash}p{6.2cm}}
 ........................... & .............................. \\
-\textbf{\small Dr. R. M. Gawande} & \textbf{\small Prof. M. T. Dhande} \\
-{\footnotesize Project Guide} & {\footnotesize Project Coordinator} \\[0.75cm]
-........................... & .............................. \\
-\textbf{\small Dr. R. M. Gawande} & \textbf{\small Dr. G. K. Kharate} \\
-{\footnotesize Head of Department} & {\footnotesize Principal}
-\end{tabular*}
+\textbf{\small Dr. R. M. Gawande} & \textbf{\small Ms. T. P. Deore} \\
+{\footnotesize Project Guide \& Head of Department} & {\footnotesize Project Coordinator}
+\end{tabular}
 
-\vspace{0.5cm}
-\noindent {\normalsize\bfseries EXAMINATION}
+\vspace{0.65cm}
+\begin{tabular}{>{\centering\arraybackslash}p{6.2cm}}
+.............................. \\
+\textbf{\small Dr. G. K. Kharate} \\
+{\footnotesize Principal}
+\end{tabular}
+\end{center}
 
-\vspace{0.75cm}
-\noindent
-\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}cc}
+\vspace{0.45cm}
+\begin{center}
+{\normalsize\bfseries EXAMINATION}
+\end{center}
+
+\vspace{0.55cm}
+\begin{center}
+\begin{tabular}{>{\centering\arraybackslash}p{6.2cm}>{\centering\arraybackslash}p{6.2cm}}
 ........................... & .............................. \\
-\textbf{\small Sign of External 1} & \textbf{\small Sign of External 2}
-\end{tabular*}
+\textbf{\small Internal Examiner} & \textbf{\small External Examiner}
+\end{tabular}
+\end{center}
 
 \restoregeometry
 
@@ -234,16 +248,16 @@ Ahire Gayatri & Kasar Kajal
 \vspace{0.6cm}
 {\large
 \justifying
-It is a privilege for us to have been associated with \textbf{\textcolor{crimsonred}{Dr. R. M. Gawande}}, our guide and Head of Department, during this project work. We have been greatly benefited by his valuable suggestions and ideas. It is with great pleasure that we express our deep sense of gratitude for his valuable guidance, constant encouragement and patience throughout this work.
+Completing this Stage-I engineering investigation required sustained technical mentorship and collaborative effort. We sincerely thank our project mentor and Department Head, \textbf{\textcolor{crimsonred}{Dr. R. M. Gawande}}, whose sharp architectural feedback, patience, and domain insights shaped the trajectory of our research from initial problem framing through system design.
 
 \vspace{0.4cm}
-We express our gratitude to \textbf{\textcolor{crimsonred}{Prof. M. T. Dhande [Project Co-ordinator]}} for his constant encouragement, co-operation, and support.
+We also extend our heartfelt appreciation to \textbf{\textcolor{crimsonred}{Ms. T. P. Deore [Project Co-ordinator]}} for coordinating our academic milestones, reviewing our progress consistently, and offering constructive direction throughout the semester.
 
 \vspace{0.4cm}
-I take this opportunity to thank all our classmates for their company during the course work and for useful discussion I had with them.
+Our sincere thanks go to our peers and laboratory colleagues in the Department of Artificial Intelligence and Data Science Engineering for their thoughtful technical debates and feedback during prototype reviews.
 
 \vspace{0.4cm}
-I would be failing in our duties if I do not make a mention of our family members including our parents for providing moral support, without which this work would not have been completed.\par
+Finally, we owe deep gratitude to our parents and families for their steady encouragement, understanding, and moral strength throughout every stage of our academic journey.\par
 }
 
 \vspace{1.2cm}
@@ -271,10 +285,13 @@ I would be failing in our duties if I do not make a mention of our family member
 \vspace{0.6cm}
 {\large
 \justifying
-The rapid proliferation of sophisticated deep generative models and synthetic media manipulation techniques, commonly known as deepfakes, has raised severe security, privacy, and integrity challenges across digital communication channels. High-fidelity synthetic imagery and videos are increasingly difficult to differentiate from authentic content using conventional human observation or standard media forensic filters. 
+The proliferation of deep generative models has fundamentally compromised the evidentiary reliability of digital visual content. Contemporary synthesis techniques—spanning Generative Adversarial Networks (GANs), autoencoders, and latent diffusion architectures—readily produce photorealistic facial manipulations that routinely bypass unassisted human inspection. As these deceptive media proliferate across online platforms, developing automated, generalizable, and interpretable forensic countermeasures has become an urgent technological priority.
 
 \vspace{0.4cm}
-This project, titled \textbf{AI Based Synthetic Media Detection System}, presents an advanced end-to-end framework designed to detect, localize, and explain digital manipulations in multi-modal media. Utilizing state-of-the-art deep convolutional networks, localized artifact attention mechanisms, and frequency-domain spectral analysis, the proposed system effectively uncovers synthetic manipulation traces such as blending boundaries, unnatural pixel distributions, facial inconsistencies, and generative artifacts. The system is engineered to provide robust, quality-agnostic detection and interpretable visual feedback, assisting forensic investigators, media platforms, and end users in safeguarding digital trust.\par
+This project, titled \textbf{AI Based Synthetic Media Detection System}, introduces an end-to-end computational framework designed to identify, localize, and explain subtle digital facial manipulations. By combining multi-perspective facial boundary localization with a fine-tuned ResNet-18 convolutional backbone and Gradient-Weighted Class Activation Mapping (Grad-CAM), the proposed architecture exposes underlying physical forgery artifacts, including blending discontinuities, texture incongruities, and boundary mismatches. Integrated into an accessible client-server platform with automated PDF audit trail generation, the system provides forensic practitioners, journalists, and media verification teams with a transparent, computationally efficient verification instrument.\par
+
+\vspace{0.5cm}
+\noindent\textbf{Keywords:} Deepfake Detection, Synthetic Media Forensics, Convolutional Neural Networks, ResNet-18, Explainable AI (XAI), Grad-CAM, FaceForensics++.
 }
 
 % ------------------------------------------------------------
@@ -300,102 +317,110 @@ This project, titled \textbf{AI Based Synthetic Media Detection System}, present
 
 \chapter{Introduction}
 
-The rapid advancement and widespread democratization of generative artificial intelligence and deep learning technologies have revolutionized the landscape of digital media synthesis. Techniques based on Generative Adversarial Networks (GANs), Variational Autoencoders (VAEs), and modern Diffusion Models now permit the automatic generation, swapping, and manipulation of human faces, expressions, and identities with remarkable photorealism. These synthetically generated or altered media, commonly known as \textbf{deepfakes}, exhibit high visual fidelity that closely mimics natural camera acquisitions, making manual visual verification virtually impossible for human observers.
+The widespread accessibility of generative deep learning models has transformed digital media synthesis. Modern architectures—including Generative Adversarial Networks (GANs) [17], autoencoders, and conditional diffusion models—can generate, reenact, and blend human facial features with visual fidelity that closely rivals authentic photography. Colloquially known as \textbf{deepfakes}, these manipulated images exhibit realistic expressions, skin textures, and lighting interactions that render manual visual verification unreliable.
 
-While generative media technologies provide innovative opportunities in cinema, computer graphics, accessibility, and virtual reality, their malicious exploitation has introduced severe threats across society. Deepfakes have been weaponized for targeted disinformation campaigns, non-consensual synthetic impersonation, political manipulation, financial fraud, reputational damage, and the fabrication of illicit evidence in judicial and forensic contexts. As synthetic media continue to grow in quality and volume across digital platforms, developing robust, automated, and explainable forensic detection frameworks has become an urgent societal and technological necessity.
+Although synthetic media generation offers creative benefits in cinema, accessibility, and visual effects, its misuse poses serious risks to information integrity. Documented threats include non-consensual impersonation, political disinformation, financial fraud, and fabricated evidence in legal proceedings. Benchmark evaluations such as \textit{FaceForensics++} [1] demonstrate that conventional detectors degrade sharply under social media compression, while recent frameworks like \textit{LAA-Net} [6] and \textit{SIDA} [7] emphasize the necessity of localized artifact attention and interpretable explanations.
 
-The proposed system, entitled \textbf{AI Based Synthetic Media Detection System}, addresses this challenge by providing an end-to-end, full-stack forensic analysis platform. The system combines automated facial extraction, deep convolutional and attention-based neural network classification, calibrated confidence scoring, and Explainable Artificial Intelligence (XAI) using Grad-CAM heatmaps to deliver interpretable, transparent, and trustworthy forensic evaluations.
+Building upon these findings, the proposed \textbf{AI Based Synthetic Media Detection System} introduces an integrated forensic verification platform. The system combines multi-cascade facial localization, residual feature extraction via ResNet-18, calibrated confidence scoring, and visual attribution through \textit{Grad-CAM} [9] to deliver both high classification accuracy and transparent forensic evidence.
 
 % ------------------------------------------------------------
 \section{Problem Definition}
 
-The pervasive dissemination of hyper-realistic AI-manipulated synthetic media across digital communication networks poses a profound threat to information integrity, personal privacy, and digital trust. The core challenges defining this problem space include:
+The unverified propagation of synthetic facial media across digital communication networks threatens personal privacy, judicial evidence integrity, and online public trust. The primary technical challenges underpinning this forensic domain include:
 
 \begin{itemize}[leftmargin=1.5em]
-    \item \textbf{Imperceptible Forgery Traces:} Modern generative architectures produce high-resolution facial imagery wherein manipulation traces, blending boundaries, and textural incongruities are imperceptible to human sensory inspection.
-    \item \textbf{Generalization Deficiency:} Traditional machine learning forensic detectors are often overfitted to specific manipulation algorithms or benchmark distributions, suffering significant performance drops when confronted with unseen generative techniques or cross-dataset conditions.
-    \item \textbf{Black-Box Decision Making:} Most conventional deep learning classifiers output solitary numerical probabilities without spatial localization or transparent visual explanations, creating a lack of forensic interpretability that prevents trust by end users and judicial authorities.
-    \item \textbf{Absence of Accessible Practical Systems:} Existing forensic models predominantly exist as command-line prototypes or isolated academic codebases, lacking practical user-facing interfaces, automated preprocessing, audit histories, and printable forensic report generation.
+    \item \textbf{Subtle Physical Manipulation Signatures:} Modern generative models minimize macro-level visual flaws. Artifacts are largely confined to subtle boundary blending seams, interpolation smoothing, and chromatic inconsistencies that evade casual human observation.
+    \item \textbf{Cross-Generator Domain Fragility:} Many conventional detectors overfit to specific training benchmarks or synthesis engines, experiencing steep accuracy declines when tested against unseen generative architectures or social media re-compression.
+    \item \textbf{Opacity of Black-Box Classifiers:} Standard neural networks output isolated probability scores without spatial or causal grounding. In legal, regulatory, or journalistic settings, ungrounded scalar predictions fail to provide the evidentiary transparency required for decision-making.
+    \item \textbf{Lack of Integrated Operational Workflows:} Most academic forensic tools exist only as standalone command-line scripts, lacking automated preprocessing, defensive input sanitization, persistent audit trails, and printable forensic documentation.
 \end{itemize}
 
-Hence, the problem is defined as the design and implementation of a robust, generalizable, and explainable AI-based forensic software system capable of automatically detecting deepfake facial imagery, calculating predictive confidence, visually localizing manipulated regions through attention heatmaps, and providing a comprehensive web management environment.
+Accordingly, this project defines its research problem as the design and engineering of an explainable, generalizable, and accessible forensic software platform capable of localizing facial regions, classifying media authenticity with calibrated certainty, visually mapping manipulation hotspots, and maintaining complete audit records within a secure web interface.
 
 % ------------------------------------------------------------
 \section{Objective}
 
-The primary objectives of the \textbf{AI Based Synthetic Media Detection System} are:
+The principal engineering and research objectives guiding this project are formulated as:
 
 \begin{enumerate}[label=\arabic*.,leftmargin=1.5em]
-    \item \textbf{Automated Face Detection and Extraction:} To implement an automated computer vision preprocessing pipeline that accurately locates, crops, and normalizes facial regions of interest from heterogeneous uploaded media.
-    \item \textbf{High-Accuracy Real/Fake Classification:} To develop a deep convolutional neural network architecture trained to distinguish genuine facial imagery from synthetic manipulations with high statistical accuracy and low false-positive rates.
-    \item \textbf{Confidence Quantification:} To produce calibrated confidence scores for each predictive inference, providing measurable certainty regarding authenticity.
-    \item \textbf{Explainable Forensic Visualization (XAI):} To incorporate Gradient-weighted Class Activation Mapping (Grad-CAM) and localized artifact attention mechanisms to visually highlight the spatial regions and blending anomalies that influenced the neural network's decision.
-    \item \textbf{Full-Stack Forensic Platform:} To design an interactive, accessible web dashboard featuring secure role-based authentication, historical detection logging, persistent database storage, administrative analytics, and downloadable forensic evaluation reports.
+    \item \textbf{Automated Multi-Angle Facial Preprocessing:} Construct an OpenCV cascade ensemble (frontal, alt2, and lateral profile) to reliably locate, crop, and normalize facial regions across varying head poses and illuminations with an appropriate contextual boundary margin.
+    \item \textbf{High-Discriminability Residual Classification:} Fine-tune a customized ResNet-18 convolutional backbone to reliably distinguish authentic camera captures from synthetic manipulations while maintaining low inference latency.
+    \item \textbf{Calibrated Confidence Quantification:} Derive statistically calibrated posterior class probabilities, offering measurable confidence metrics that prevent overconfident misclassifications on ambiguous inputs.
+    \item \textbf{Transparent Spatial Saliency (XAI):} Implement Gradient-Weighted Class Activation Mapping (Grad-CAM) at the final residual block to visually isolate manipulation hotspots, displaying normalized heatmaps over the original facial crop.
+    \item \textbf{Full-Stack Forensic Interface and Audit Logging:} Engineer a secure Flask-based web application providing role-based user management, dual-engine database persistence (MySQL with SQLite automatic fallback), interactive analytical dashboards, and downloadable forensic PDF dossiers.
 \end{enumerate}
 
 % ------------------------------------------------------------
 \section{Project Scope}
 
-The scope of this project encompasses both technical deep learning forensics and practical software engineering:
+The operational and research boundaries of this project encompass the following dimensions:
 
 \begin{itemize}[leftmargin=1.5em]
-    \item \textbf{Target Media Scope:} The primary focus of the system is image-based facial deepfake analysis, addressing key manipulation categories including face-swap synthesis, facial reenactment, and full-face synthetic generation.
-    \item \textbf{Algorithmic Scope:} Implementation of convolutional feature extractors, multi-scale localized artifact attention layers, transfer learning backbones, and gradient-based interpretability heatmaps.
-    \item \textbf{Preprocessing Scope:} Automated multi-format image ingestion, facial landmark detection, bounding box extraction, affine alignment, and input normalization.
-    \item \textbf{Application Scope:} A complete web application utilizing a modular Python Flask backend, responsive HTML5/CSS3/JavaScript frontend, relational database storage for detection logs, and automated PDF report compilation.
-    \item \textbf{Operational Scope:} Dual-tier operational interface supporting standard user verification and administrative system oversight.
-    \item \textbf{Future / Out of Scope:} Real-time ultra-high-definition video streaming analysis and synthetic voice/audio synthesis detection are identified as future modular extensions beyond the current Stage I scope.
+    \item \textbf{Target Media Scope:} The core analysis centers on static digital facial imagery, covering major manipulation typologies including identity swapping, facial reenactment, expression transfer, and entirely synthetic face synthesis.
+    \item \textbf{Algorithmic Scope:} Implementation of deep residual representations (ResNet-18), transfer learning optimization, and gradient-weighted spatial backpropagation for localized artifact attribution.
+    \item \textbf{Preprocessing Scope:} Automated MIME-type and payload validation, multi-angle facial ROI detection (Haar cascade ensemble), margin padding to capture boundary seams, spatial resizing to $224 \times 224$ pixels, and tensor normalization ($\mu=[0.5, 0.5, 0.5]$, $\sigma=[0.5, 0.5, 0.5]$).
+    \item \textbf{Application Scope:} An integrated client-server architecture built with a lightweight Python Flask service layer, dynamic HTML5/CSS3/JavaScript frontends, relational audit logging, and automated ReportLab PDF dossier generation.
+    \item \textbf{User Operational Scope:} Multi-role operational access supporting standard analysts (uploading, real-time inspection, dossier export) and administrators (system health metrics, user management, global audit logs).
+    \item \textbf{Delimitations / Out-of-Scope:} Multi-modal audio-visual synchronization analysis and live high-definition video stream processing are designated for Stage II expansion.
 \end{itemize}
 
 % ------------------------------------------------------------
 \section{Hypothesis}
 
-The research and development of the proposed system are grounded upon two foundational hypotheses:
+The methodological design of the proposed forensic system is grounded upon two primary empirical hypotheses:
 
 \begin{enumerate}[label=\textbf{H\arabic*:},leftmargin=2.5em]
-    \item \textbf{Artifact Persistence Hypothesis:} Despite photorealistic perceptual quality, all deep generative processes (GANs, VAEs, and diffusion networks) inherently leave subtle, non-semantic physical and mathematical anomalies. These include localized blending edge discontinuities, high-frequency spectral distortions, mismatched color channel correlations, and unnatural pixel gradient distributions that distinguish synthetic content from genuine sensor-acquired imagery.
-    \item \textbf{Attention and Interpretability Hypothesis:} Formulating deepfake detection with localized artifact attention mechanisms and gradient-based spatial saliency mapping (Grad-CAM) not only improves cross-manipulation classification accuracy and quality-agnostic generalization, but also yields coherent visual heatmaps that align with authentic manipulation boundaries for human verification.
+    \item \textbf{Physical Artifact Invariance Hypothesis:} Regardless of perceptual realism, generative synthesis pipelines (autoencoder blending, GAN upsampling, diffusion denoising) introduce unavoidable structural and mathematical discrepancies. These include boundary blending discontinuities, warped pixel gradients, and high-frequency spectral attenuations that differentiate synthetic outputs from authentic camera sensor acquisitions.
+    \item \textbf{Gradient-Weighted Attribution Hypothesis:} Formulating deepfake detection with residual feature backpropagation (Grad-CAM) yields well-localized spatial activation maps that correlate directly with genuine manipulation seams, providing interpretable visual evidence that substantially elevates forensic confidence without adding inference latency.
 \end{enumerate}
 
 % ------------------------------------------------------------
 \section{Dependency}
 
-The successful design, implementation, and deployment of the proposed system depend upon the following technical components:
+The technical realization of the proposed forensic framework relies upon the following structural dependencies:
 
 \begin{itemize}[leftmargin=1.5em]
-    \item \textbf{Hardware Infrastructure:}
+    \item \textbf{Computational Hardware:}
     \begin{itemize}[label=--]
-        \item High-performance computing workstation equipped with an NVIDIA GPU (minimum 6GB VRAM, CUDA and cuDNN acceleration enabled) for model training and accelerated inference.
-        \item Minimum 8GB system RAM and multi-core CPU (Intel Core i5/i7 or AMD Ryzen 5/7 equivalent) for preprocessing pipelines.
+        \item Workstation equipped with an NVIDIA dedicated GPU (minimum 6GB VRAM, CUDA/cuDNN enabled) for model training and accelerated inference, alongside multi-core x86-64 CPUs and 8GB system RAM for preprocessing routines.
     \end{itemize}
-    \item \textbf{Software and Framework Dependencies:}
+    \item \textbf{Software Environment and Frameworks:}
     \begin{itemize}[label=--]
         \item Python 3.10+ runtime environment.
-        \item Deep Learning frameworks: PyTorch / TensorFlow, Torchvision, Torchaudio.
-        \item Computer Vision and Image Processing: OpenCV (\texttt{cv2}), Pillow (PIL), Dlib, MTCNN.
-        \item Web Backend: Flask framework, Werkzeug, Jinja2 templating.
-        \item Database: MySQL 8.0+ with automatic SQLite 3 failover for resilient relational audit persistence and user credential management.
-        \item Web Frontend: HTML5, CSS3, modern Vanilla JavaScript, Chart.js for data visualization.
+        \item Deep Learning: PyTorch 2.x and Torchvision (configured with CPU/CUDA execution fallbacks).
+        \item Computer Vision: OpenCV (\texttt{cv2}) and Pillow (PIL) for image manipulation, colorspace transformations, and cascade localization.
+        \item Web Framework: Flask 2.3+, Werkzeug, and Jinja2 templating.
+        \item Persistence Layer: Relational MySQL 8.0+ engine with transparent automatic fallback to a zero-configuration SQLite store.
+        \item Reporting Engine: ReportLab for programmatic PDF dossier compilation.
     \end{itemize}
-    \item \textbf{Dataset and Benchmark Dependencies:}
+    \item \textbf{Benchmark Forensic Datasets:}
     \begin{itemize}[label=--]
-        \item Standardized open benchmark repositories: FaceForensics++, Celeb-DF, and social media synthesis sets (SID-Set) for training, validation, and empirical cross-testing.
+        \item Standardized open benchmark repositories—predominantly FaceForensics++ (C23 and C40 compression tiers) and Celeb-DF—for model fine-tuning, cross-validation, and robustness evaluation.
     \end{itemize}
 \end{itemize}
 
 % ------------------------------------------------------------
 \section{Strategy Plan to Solve Problem}
 
-To systematically achieve the defined objectives, a phased engineering roadmap has been established:
+To execute the formulated objectives systematically, the project follows a disciplined multi-phase engineering plan:
 
 \begin{enumerate}[label=\textbf{Phase \arabic*:},leftmargin=4.5em]
-    \item \textbf{Domain Survey \& Dataset Preparation:} Comprehensive analysis of state-of-the-art literature, acquisition and curation of authentic and deepfake facial image datasets, and establishing standardized data augmentation and preprocessing pipelines.
-    \item \textbf{Facial Preprocessing Pipeline:} Implementation of automated face detection algorithms (MTCNN / OpenCV Haar cascades), facial region bounding, aspect-ratio preserved resizing, and RGB normalization.
-    \item \textbf{Model Architecture Design \& Training:} Development of deep convolutional feature representations combined with attention layers; optimizing loss functions, fine-tuning hyperparameters, and training the classifier for Real versus Fake discrimination.
-    \item \textbf{Explainable AI (XAI) Integration:} Implementation of Grad-CAM algorithms to extract feature activation maps from final convolutional layers, superimposing normalized color heatmaps onto input faces for visual artifact explanation.
-    \item \textbf{Web Platform \& Database Engineering:} Building the modular Flask backend API, user authentication module, responsive client-side interface, database schema for detection history, and automated report generation engine.
-    \item \textbf{System Integration, Testing \& Evaluation:} Executing rigorous cross-dataset testing, confusion matrix computation, evaluating classification metrics (Accuracy, Precision, Recall, AUC-ROC), and compiling Stage I documentation.
+    \item \textbf{Empirical Review \& Benchmark Curation:} Reviewing published literature on facial forensics, gathering authentic and manipulated image splits across diverse compression tiers, and standardizing data augmentation protocols.
+    \item \textbf{Preprocessing \& Face Localization Engineering:} Implementing multi-angle cascade classifiers to isolate facial boundaries robustly, incorporating contextual margin expansion to protect perimeter blending artifacts.
+    \item \textbf{Classifier Architecture \& Training:} Fine-tuning the ResNet-18 residual backbone, optimizing cross-entropy loss, calibrating decision thresholds, and evaluating classification metrics on validation splits.
+    \item \textbf{Grad-CAM Interpretability Engine:} Hooking into backward gradient flows at the final convolutional layer (\texttt{layer4.conv2}) to synthesize and overlay normalized Jet heatmaps onto query faces.
+    \item \textbf{Web Framework \& Persistence Layer:} Constructing the Flask application, implementing PBKDF2-SHA256 user authentication, integrating dual-engine database fallback, and developing interactive dashboards.
+    \item \textbf{Verification, Evaluation \& Reporting:} Performing cross-dataset evaluations, measuring latency and resource utilization, generating test dossiers, and finalizing Stage-I documentation.
 \end{enumerate}
+
+% ------------------------------------------------------------
+\section*{Organization of the Report}
+\addcontentsline{toc}{section}{Organization of the Report}
+Chapter 2 deals with the Literature Survey of existing deepfake detection methods, while Chapter 3 addresses the Software and Hardware Requirements. Chapters 4, 5, and 6 present the System Architecture, Algorithm Study, and System Design, and Chapters 7 through 10 cover System Implementation, Expected Results, Applications, and Conclusions.
+
+% ------------------------------------------------------------
+\section{Summary}
+This chapter introduced the synthetic media detection problem, objectives, scope, hypotheses, dependencies, and report organization. Chapter 2 presents the Literature Survey of foundational and state-of-the-art deepfake detection techniques.
 
 % ============================================================
 % CHAPTER 2: LITERATURE SURVEY
@@ -403,9 +428,9 @@ To systematically achieve the defined objectives, a phased engineering roadmap h
 \newpage
 \chapter{Literature Survey}
 
-Deepfake and synthetic media detection has evolved into a prominent frontier of artificial intelligence, computer vision, and digital media forensics. Early digital forensic techniques relied on handcrafted spatial features, metadata verification, and biological anomalies such as abnormal blink rates, asymmetrical facial blood flow (photoplethysmography), and head-pose discrepancies. However, modern generative models---including advanced GANs (StyleGAN, StarGAN), Diffusion Probabilistic Models (Stable Diffusion, Midjourney), and latent-diffusion face-swapping engines---have largely eliminated these overt biological anomalies. Consequently, recent forensic literature centers on deep learning representations, localized artifact attention, cross-modal reasoning, and Explainable AI (XAI).
+Digital visual forensics has undergone a profound evolution over the past decade. Early detection methodologies relied predominantly on handcrafted spatial statistics, sensor PRNU (Photo-Response Non-Uniformity) noise analysis, and biological anomalies such as unnatural blink frequencies, inconsistent head poses, and disrupted facial blood perfusion. However, contemporary generative frameworks—spanning progressive GANs, conditional latent diffusion models, and automated face-swapping pipelines—synthesize realistic biological features that effectively circumvent these early heuristic checks.
 
-This chapter presents a structured critical review of foundational and contemporary literature that directly informs the design, architecture, and feature pipeline of the proposed \textbf{AI Based Synthetic Media Detection System}.
+Consequently, modern forensic research has shifted toward deep convolutional representation learning, localized spatial attention mechanisms, frequency-domain spectral analysis, and Explainable AI (XAI). This chapter presents a critical, structured review of foundational benchmarks and state-of-the-art architectures that directly motivate the design, feature pipeline, and explainability mechanisms of the proposed \textbf{AI Based Synthetic Media Detection System}.
 
 % ------------------------------------------------------------
 \section{Table of Related Papers Referred}
@@ -423,15 +448,15 @@ Table \ref{tab:lit_survey} provides a comparative summary of prominent research 
 \hline
 \textbf{Sr.} & \textbf{Paper Title} & \textbf{Year} & \textbf{Publisher} & \textbf{Methodology / Core Contribution} & \textbf{Benchmark / Key Findings} \\
 \hline
-1 & LAA-Net: Localized Artifact Attention Network for Quality-Agnostic Deepfake Detection & 2024 & IEEE / CVF (CVPR) & Multi-scale artifact attention modules, Enhanced FPN (E-FPN), localized attention loss & Celeb-DF, FF++; Superior quality-agnostic generalization on compressed inputs. \\
+1 & LAA-Net: Localized Artifact Attention Network for Quality-Agnostic Deepfake Detection [6] & 2024 & IEEE / CVF (CVPR) & Multi-scale artifact attention modules, Enhanced FPN (E-FPN), localized attention loss & Celeb-DF, FF++; Superior quality-agnostic generalization on compressed inputs. \\
 \hline
-2 & SIDA: Social Media Image Deepfake Detection, Localization \& Explanation & 2025 & IEEE / CVF (CVPR) & Large Multimodal Model (LMM), multi-task mask prediction, verbalized forensic rationale & SID-Set (300K images); Unified detection, pixel-level localization, and explainability. \\
+2 & SIDA: Social Media Image Deepfake Detection, Localization \& Explanation [7] & 2025 & IEEE / CVF (CVPR) & Large Multimodal Model (LMM), multi-task mask prediction, verbalized forensic rationale & SID-Set (300K images); Unified detection, pixel-level localization, and explainability. \\
 \hline
-3 & Deepfake Face Detection Using Hybrid Bag-of-Visual-Words and Multi-CNN Fusion & 2026 & IEEE Access / Springer & Hybrid fusion of BoVW handcrafted descriptors (SURF, FAST, HOG) with Multi-CNN deep features & 6 benchmark datasets; Up to 97.55\% accuracy with robust cross-dataset resilience. \\
+3 & Deepfake Face Detection Using Hybrid Bag-of-Visual-Words and Multi-CNN Fusion [19] & 2026 & IEEE Access / Springer & Hybrid fusion of BoVW handcrafted descriptors (SURF, FAST, HOG) with Multi-CNN deep features & 6 benchmark datasets; Up to 97.55\% accuracy with robust cross-dataset resilience. \\
 \hline
-4 & FaceForensics++: Learning to Detect Manipulated Facial Images & 2019 & IEEE / CVF (ICCV) & Benchmark dataset generation across 4 manipulation types, XceptionNet baseline & Established foundational forensic benchmark across varied compression levels. \\
+4 & FaceForensics++: Learning to Detect Manipulated Facial Images [1] & 2019 & IEEE / CVF (ICCV) & Benchmark dataset generation across 4 manipulation types, XceptionNet baseline & Established foundational forensic benchmark across varied compression levels. \\
 \hline
-5 & Face X-Ray for More General Face Forgery Detection & 2020 & IEEE / CVF (CVPR) & Blending boundary representation learning without dependency on synthetic artifacts & High generalization to unseen forgery algorithms based on boundary artifacts. \\
+5 & Face X-Ray for More General Face Forgery Detection [2] & 2020 & IEEE / CVF (CVPR) & Blending boundary representation learning without dependency on synthetic artifacts & High generalization to unseen forgery algorithms based on boundary artifacts. \\
 \hline
 \end{tabularx}
 \end{table}
@@ -442,11 +467,11 @@ Table \ref{tab:lit_survey} provides a comparative summary of prominent research 
 \textbf{Publication Venue:} IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024.
 
 \subsection{Contribution of Paper 1}
-The primary contribution of LAA-Net lies in addressing a major shortcoming of standard CNN detectors: severe performance degradation when evaluating compressed, degraded, or social-media shared media. Rather than computing holistic image features that are easily distorted by post-processing filters, LAA-Net introduces an \textbf{Enhanced Feature Pyramid Network (E-FPN)} and \textbf{Localized Artifact Attention (LAA)} modules. Key contributions include:
+Standard convolutional detectors frequently suffer steep accuracy drops when media undergo lossy compression or social platform resizing. To overcome this fragility, Nguyen et al. [6] designed an architecture combining an \textbf{Enhanced Feature Pyramid Network (E-FPN)} with \textbf{Localized Artifact Attention (LAA)} blocks, shifting focus away from global semantics toward fine-grained manipulation zones. Major takeaways include:
 \begin{itemize}[leftmargin=1.5em]
-    \item Directing attention specifically toward artifact-prone boundary regions (e.g., facial perimeter, blending seams, and iris/mouth interfaces).
-    \item Demonstrating superior cross-dataset generalization across Celeb-DF, FaceForensics++, and WildDeepfake datasets.
-    \item Formulating attention heatmaps that highlight manipulation clusters, providing strong architectural motivation for incorporating spatial attention and visual heatmaps into the proposed project.
+    \item Concentrating network attention on vulnerable anatomical seams—such as jawlines, eye contours, and mouth perimeters—where blending mismatches persist.
+    \item Sustaining strong zero-shot transferability across Celeb-DF [14], FaceForensics++ [1], and WildDeepfake [15] benchmarks despite quality degradation.
+    \item Validating spatial attention heatmaps as reliable indicators of tampered clusters, directly motivating our Grad-CAM [9] integration.
 \end{itemize}
 
 \subsection{Paper Name 2: SIDA (2025)}
@@ -455,11 +480,11 @@ The primary contribution of LAA-Net lies in addressing a major shortcoming of st
 \textbf{Publication Venue:} IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025.
 
 \subsection{Contribution of Paper 2}
-The SIDA framework fundamentally redefines the objective of deepfake forensics from binary classification into a tripartite paradigm: \textbf{Detection, Localization, and Explanation}. Its key contributions include:
+Huang et al. [7] expanded synthetic media forensics beyond simple binary labeling by uniting three tasks: \textbf{authenticity classification, pixel-level localization, and textual reasoning}. Their work contributes three central advances:
 \begin{itemize}[leftmargin=1.5em]
-    \item Introduction of the extensive \textbf{SID-Set} benchmark comprising over 300,000 authentic and AI-generated social media images spanning multiple diffusion models and GAN architectures.
-    \item Coupling deep visual features with a Large Multimodal Model (LMM) to predict pixel-level segmentation masks and generate textual explanations of forensic artifacts.
-    \item Providing the primary empirical inspiration for the proposed system's explainability pipeline, proving that visual heatmaps (such as Grad-CAM) and descriptive forensic feedback are essential for human investigator trust.
+    \item Curating \textbf{SID-Set}, a 300,000-image corpus reflecting realistic social media compression across modern diffusion and GAN generators.
+    \item Pairing visual encoders with a multimodal language backbone to output both spatial tamper masks and human-readable forensic rationales.
+    \item Confirming that transparent visual explanations—rather than isolated probability scores—are indispensable for analyst confidence in real-world verification.
 \end{itemize}
 
 \subsection{Paper Name 3: Hybrid BoVW and Multi-CNN Feature Fusion (2026)}
@@ -468,47 +493,51 @@ The SIDA framework fundamentally redefines the objective of deepfake forensics f
 \textbf{Publication Venue:} IEEE Access / Springer Applied Intelligence, 2026.
 
 \subsection{Contribution of Paper 3}
-This contemporary study addresses the semantic-versus-forensic dilemma in deepfake detection through feature-level fusion:
+Alrahhal et al. [19] investigated why deep networks occasionally miss subtle physical tampering by fusing classical vision descriptors with deep neural representations:
 \begin{itemize}[leftmargin=1.5em]
-    \item Demonstrates that purely deep convolutional networks often focus excessively on high-level semantic attributes rather than low-level physical inconsistencies.
-    \item Synthesizes traditional handcrafted local descriptors---including Bag-of-Visual-Words (BoVW), Histogram of Oriented Gradients (HOG), Speeded-Up Robust Features (SURF), and Features from Accelerated Segment Test (FAST)---with multi-scale CNN representations (ResNet-50, MobileNet, and ShuffleNet).
-    \item Achieved an exceptional classification accuracy of 97.55\% across six benchmark datasets, substantiating the strategy of integrating localized facial structural analysis with deep neural representation learning.
+    \item Showed that end-to-end convolutional models can over-rely on high-level facial identity cues while overlooking micro-textural discontinuities.
+    \item Combined local gradient and keypoint descriptors (BoVW, HOG, SURF, FAST) alongside multi-backbone CNN embeddings (ResNet-50, MobileNet, ShuffleNet).
+    \item Reached 97.55\% accuracy over six forensic datasets, reinforcing the value of pairing local structural analysis with residual neural features.
 \end{itemize}
 
 % ------------------------------------------------------------
 \section{Existing System}
 
-Current commercial and academic systems for deepfake detection typically rely on the following architectures:
+Conventional academic and commercial frameworks for synthetic visual media detection generally cluster into four primary categories:
 \begin{enumerate}[label=\arabic*.,leftmargin=1.5em]
-    \item \textbf{Standalone Deep CNN Classifiers:} Architectures such as vanilla ResNet, XceptionNet, or EfficientNet trained end-to-end on fixed benchmark datasets (e.g., FaceForensics++).
-    \item \textbf{Frequency-Domain Analyzers:} Techniques applying 2D Discrete Fourier Transforms (DFT) or Discrete Cosine Transforms (DCT) to detect high-frequency spectral spikes characteristic of upsampling artifacts in convolutional GANs.
-    \item \textbf{Heuristic Biological Detectors:} Systems tracking eye-blinking periodicity, head motion inconsistencies, or photoplethysmography (PPG) pulse extraction across sequential video frames.
-    \item \textbf{Command-Line Academic Prototypes:} Open-source script-based repositories requiring specialized local Python/CUDA environments for execution.
+    \item \textbf{Standard Convolutional Classifiers:} Deep vision backbones—such as standard XceptionNet [11], ResNet-50, or EfficientNet [12]—trained directly on fixed benchmark datasets to predict a scalar forgery likelihood.
+    \item \textbf{Fourier and Cosine Frequency Decomposers:} Systems using 2D Discrete Cosine Transforms (DCT) or Fast Fourier Transforms (FFT) to capture periodic high-frequency checkerboard patterns produced by generative deconvolution layers.
+    \item \textbf{Biological and Physiological Monitors:} Classical detectors tracking temporal blink rhythm, corneal specular reflection geometry, or remote photoplethysmography (rPPG) pulses across multi-frame video sequences.
+    \item \textbf{Isolated Research Prototypes:} Command-line script repositories that require specialized local execution environments, lacking user-facing interfaces or integrated data pipelines.
 \end{enumerate}
 
 % ------------------------------------------------------------
 \section{Drawbacks of Existing System}
 
-Critical evaluation of existing systems reveals multiple fundamental limitations:
+A systematic analysis of existing approaches reveals several fundamental shortcomings:
 \begin{itemize}[leftmargin=1.5em]
-    \item \textbf{Opaque Black-Box Nature:} Conventional systems output a simple binary label or confidence float without any spatial justification, leaving human analysts unable to verify whether the decision was prompted by genuine manipulation or coincidental background artifacts.
-    \item \textbf{Poor Cross-Domain and Compression Robustness:} Detectors trained on pristine raw datasets frequently collapse when processing compressed images encountered on social platforms (WhatsApp, Twitter/X, Instagram) where JPEG compression and spatial resizing suppress subtle mathematical artifacts.
-    \item \textbf{Vulnerability to Contemporary Generative Models:} Detectors trained purely on early GAN artifacts (such as Deepfakes and FaceSwap) fail to identify modern Latent Diffusion Model (LDM) synthesis or Sora/Flux-based photorealistic generative outputs.
-    \item \textbf{Absence of Integrated User Workflows:} Most solutions lack user authentication, persistent audit logging, automated face alignment preprocessing, multi-user role management, and downloadable forensic compliance reports.
-    \item \textbf{High Computational Overhead:} Many academic ensembles require prohibitive multi-GPU server infrastructure, rendering them impractical for rapid desktop or web-based triage.
+    \item \textbf{Decision Opacity and Evidentiary Inadmissibility:} Standard classifiers provide single probability values without spatial localization. Forensic analysts cannot confirm whether an assessment is based on genuine forgery traces or irrelevant background features.
+    \item \textbf{Vulnerability to Social Media Compression:} Detectors trained on uncompressed imagery frequently fail when evaluating media re-compressed with lossy codecs (e.g., JPEG, H.264), where high-frequency generative cues are heavily quantized.
+    \item \textbf{Generalization Collapse Across Novel Generators:} Models optimized for specific autoencoders or early GANs often exhibit severe performance degradation when exposed to modern diffusion-based synthesis engines.
+    \item \textbf{Absence of End-to-End Operational Workflows:} Existing academic prototypes largely omit essential production features, such as defensive input verification, role-based user management, persistent audit histories, and exportable forensic dossiers.
+    \item \textbf{High Compute and Deployment Footprints:} Multi-model vision ensembles often require expensive multi-GPU servers, precluding lightweight deployment on commodity workstations or standard web hosting.
 \end{itemize}
 
 % ------------------------------------------------------------
 \section{Future Work in Existing System (in all scenarios)}
 
-To counteract the evolving threats posed by increasingly sophisticated generative media, existing forensic methodologies require significant continuous enhancement across multiple operational dimensions:
+Addressing the ongoing advances in generative synthesis requires progressive innovation across several technical frontiers:
 \begin{enumerate}[label=\arabic*.,leftmargin=1.5em]
-    \item \textbf{Unified Multi-Modal Forensics:} Developing joint vision-language-audio forensic frameworks capable of simultaneously scrutinizing video frames, synchronized lip movement, speech audio spectrographs, and semantic context.
-    \item \textbf{Quality-Agnostic and Self-Supervised Learning:} Transitioning toward self-supervised representation learning and artifact-invariant contrastive objectives that remain resilient under severe lossy compression, noise corruption, and adversarial perturbation.
-    \item \textbf{Standardized Explainability \& Forensic Auditability:} Establishing legally defensible XAI standards that translate neural attention maps into standardized forensic evidence admissible in judicial proceedings.
-    \item \textbf{Real-Time Edge-Device Deployment:} Optimizing models through tensor quantization, pruning, and lightweight mobile backbones (e.g., MobileNetV4, TinyViT) to facilitate on-device real-time deepfake verification on mobile cameras and browser extensions.
-    \item \textbf{Continuous Generative Arms-Race Adaptation:} Integrating continual learning mechanisms to dynamically ingest new generative synthesis signatures (e.g., emerging Diffusion and Autoregressive models) without catastrophic forgetting of prior manipulation types.
+    \item \textbf{Multimodal Audio-Visual Forensic Integration:} Developing joint vision-language-audio models capable of validating facial dynamics, phoneme-viseme alignment, and acoustic spectral signatures simultaneously.
+    \item \textbf{Compression-Invariant Contrastive Representations:} Constructing self-supervised learning objectives that isolate intrinsic structural manipulation boundaries regardless of lossy encoding degradation.
+    \item \textbf{Standardized Forensic Saliency Metrics:} Establishing validated quantitative criteria for explainability maps to ensure technical and legal rigor in judicial proceedings.
+    \item \textbf{Lightweight On-Device Verification:} Applying model pruning, knowledge distillation, and integer quantization to enable low-latency inference on edge devices, mobile cameras, and browser extensions.
+    \item \textbf{Continual Learning for Emerging Generators:} Implementing rehearsal-free continual learning strategies that absorb novel generative synthesis signatures without catastrophic forgetting of earlier manipulation methods.
 \end{enumerate}
+
+% ------------------------------------------------------------
+\section{Summary}
+This chapter reviewed foundational and contemporary deepfake detection literature, identifying key gaps in compression resilience and explainability. Chapter 3 addresses the Software and Hardware Requirement Analysis for the proposed system.
 
 % ============================================================
 % CHAPTER 3: REQUIREMENT ANALYSIS
@@ -516,19 +545,19 @@ To counteract the evolving threats posed by increasingly sophisticated generativ
 \newpage
 \chapter{Requirement Analysis}
 
-Software requirement analysis is a fundamental phase in the engineering life cycle that establishes a formal foundation for the design, implementation, verification, and deployment of the proposed system. This chapter articulates the comprehensive functional requirements, hardware and software infrastructure, external interface specifications, and multi-dimensional non-functional quality attributes governing the \textbf{AI Based Synthetic Media Detection System}.
+Requirement engineering forms the structural basis for designing, constructing, and validating the proposed media verification platform. Translating high-level forensic objectives into explicit functional specifications and operational constraints ensures that the system satisfies forensic accuracy, execution speed, and software reliability standards. This chapter defines the functional requirements, hardware and software dependencies, interface protocols, and non-functional quality attributes governing the \textbf{AI Based Synthetic Media Detection System}.
 
 % ------------------------------------------------------------
 \section{Requirement Feature of System}
 
-The system encompasses nine core functional features engineered to provide an automated, transparent, and user-centric forensic investigation environment:
+The technical requirements are organized into nine essential functional capabilities that collectively support end-to-end media authentication:
 
 \begin{enumerate}[label=\textbf{F\arabic*:},leftmargin=2.5em]
     \item \textbf{Secure Authentication and Role-Based Access Control (RBAC):} Provides multi-tiered access control separating standard registered users from administrators. Standard users can upload media, perform analysis, and access their personal detection history, while administrators possess supervisory privileges to monitor user accounts, audit system traffic, and review global detection logs.
-    \item \textbf{Automated Media Ingestion and Preprocessing:} Ingests multi-format digital imagery (JPEG, PNG, WEBP), performs data integrity validation, normalizes color space, scales dimensions to model input requirements ($224 \times 224$ or $256 \times 256$), and standardizes tensor tensors.
+    \item \textbf{Automated Media Ingestion and Preprocessing:} Ingests multi-format digital imagery (JPEG, PNG, WEBP), performs data integrity validation, normalizes color space, scales dimensions to model input requirements ($224 \times 224$ or $256 \times 256$), and standardizes numerical tensors for model consumption.
     \item \textbf{Robust Face Detection and Extraction:} Automatically locates facial bounding boxes using multi-task cascaded neural networks or Haar feature classifiers, executing precise face cropping, alignment, and facial region-of-interest (ROI) isolation.
     \item \textbf{Deep Learning Real/Fake Classification:} Evaluates the isolated facial region using fine-tuned deep convolutional networks with localized attention mechanisms to render a conclusive binary prediction: \textbf{Real} (authentic camera acquisition) or \textbf{Fake} (synthetically manipulated or generated).
-    \item \textbf{Calibrated Confidence Scoring:} Quantifies predictive certainty by calculating a normalized confidence percentage ($0.00\%$ to $100.00\%$) alongside class likelihood probabilities, alerting investigators to ambiguous or borderline borderline cases.
+    \item \textbf{Calibrated Confidence Scoring:} Quantifies predictive certainty by calculating a normalized confidence percentage ($0.00\%$ to $100.00\%$) alongside class likelihood probabilities, alerting investigators to ambiguous or borderline or ambiguous classification cases.
     \item \textbf{Explainable AI (XAI) Grad-CAM Heatmap Visualization:} Extracts feature activation maps from the final convolutional layers, generating gradient-weighted heatmaps. Warm color gradients (red, yellow) visually spotlight the localized facial regions (e.g., blending seams, eye boundaries, mouth perimeter) that most influenced the manipulation classification.
     \item \textbf{Interactive Forensic Result Dashboard:} Presents original imagery, cropped facial detections, predicted labels, confidence metrics, and superimposed explainability heatmaps side-by-side in a responsive, modern graphical layout.
     \item \textbf{Persistent Audit Logging and History Management:} Automatically writes detection metadata—including timestamp, user ID, file signature, predicted outcome, and confidence score—into a relational database, allowing users to query, review, or filter historical evaluations.
@@ -653,10 +682,10 @@ Non-functional requirements describe the operational constraints, quality standa
 
 \subsection{Security Requirements}
 \begin{itemize}[leftmargin=1.5em]
-    \item \textbf{Credential Protection:} User passwords must be securely salted and hashed using cryptographic one-way hashing algorithms (such as PBKDF2 with SHA-256 or bcrypt) prior to database insertion.
-    \item \textbf{Injection Defense:} All database transactions must utilize parameterized SQL queries or ORM abstractions to completely eliminate SQL injection vulnerabilities.
-    \item \textbf{Cross-Site Security:} Session cookies must incorporate \texttt{HttpOnly} and \texttt{SameSite} flags to safeguard against Cross-Site Scripting (XSS) and Cross-Site Request Forgery (CSRF).
-    \item \textbf{Role Isolation:} Administrative dashboards and user database logs must be accessible exclusively to authenticated administrator accounts with verified token claims.
+    \item \textbf{Credential Protection:} Account passwords are never stored in plaintext; every credential undergoes cryptographic salting and PBKDF2-SHA256 hashing before persistence.
+    \item \textbf{Injection Defense:} Every relational query employs bound parameters and prepared statements to block SQL injection payloads at the database driver level.
+    \item \textbf{Cross-Site Security:} Authentication cookies enforce \texttt{HttpOnly} and \texttt{SameSite} policies to mitigate session hijacking, XSS, and CSRF vectors.
+    \item \textbf{Role Isolation:} Supervisory analytics and user audit records remain strictly gated behind verified administrator session claims.
 \end{itemize}
 
 \subsection{Software Quality Attributes}
@@ -680,25 +709,29 @@ Non-functional requirements describe the operational constraints, quality standa
     \item \textbf{Time Synchronization:} All audit logs and generated forensic reports must record synchronized UTC timestamps alongside localized system timestamps.
 \end{itemize}
 
+% ------------------------------------------------------------
+\section{Summary}
+This chapter defined the functional capabilities, hardware and software specifications, external interfaces, and non-functional quality attributes. Chapter 4 details the proposed System Architecture and modular breakdown.
+
 % ============================================================
 % CHAPTER 4: SYSTEM ARCHITECTURE
 % ============================================================
 \newpage
 \chapter{System Architecture}
 
-The system architecture defines the structural conceptualization, component interactions, data pathways, and modular breakdown governing the \textbf{AI Based Synthetic Media Detection System}. A well-engineered architecture ensures seamless communication between the client-facing presentation layer, the application server, the deep learning inference engine, and the underlying persistence database.
+The system architecture outlines the structural organization, component responsibilities, data flows, and subsystem interactions of the \textbf{AI Based Synthetic Media Detection System}. An effective forensic architecture requires clean modular boundaries among client interfaces, web routing services, deep neural inference engines, and persistent data storage.
 
 % ------------------------------------------------------------
 \section{Proposed System}
 
-The proposed system is an end-to-end, full-stack, web-based digital media forensic application engineered to automate the detection, localization, and visual explanation of manipulated facial media. In contrast to isolated experimental command-line scripts, the proposed system delivers an integrated operational platform characterized by the following advancements:
+The proposed platform is an integrated, client-server forensic application engineered to streamline the identification, spatial localization, and visual interpretation of manipulated facial imagery. Moving beyond standalone command-line scripts, the system offers an end-to-end operational workflow characterized by the following architectural choices:
 
 \begin{itemize}[leftmargin=1.5em]
-    \item \textbf{Decoupled Multi-Tier Topology:} Establishes clear separation of concerns across the frontend user interface, the Flask application backend, the deep learning inference pipeline, and the relational persistence database.
-    \item \textbf{Automated Computer Vision Ingestion:} Relieves the user of manual image preparation by integrating automated face detection, boundary cropping, aspect-ratio preservation, and tensor normalization directly within the pipeline.
-    \item \textbf{Dual-Output Model Inference:} Concurrently produces a binary classification prediction (\textbf{Real} vs. \textbf{Fake}) alongside a continuous calibrated confidence metric, reducing false confidence in ambiguous edge cases.
-    \item \textbf{Integrated Explainable AI (XAI):} Incorporates Gradient-weighted Class Activation Mapping (Grad-CAM) to generate spatial artifact heatmaps, visually demonstrating the precise pixels and boundaries that prompted the model's judgment.
-    \item \textbf{Auditable Persistence \& Reporting:} Automatically logs every evaluation session to a relational audit database and provides one-click generation of structured PDF forensic evaluation reports.
+    \item \textbf{Decoupled Multi-Tier Organization:} Maintains strict separation of concerns among the presentation tier (HTML5/CSS3/JavaScript), the application gateway (Python Flask), the inference runtime (PyTorch/OpenCV), and the persistence tier.
+    \item \textbf{Automated Ingestion and Alignment:} Eliminates manual cropping through an automated computer vision pipeline that handles facial detection, aspect-ratio-preserving padding, contextual margin expansion, and tensor standardization.
+    \item \textbf{Calibrated Dual-Output Prediction:} Concurrently computes a discrete binary verdict (\textbf{Real} vs. \textbf{Fake}) alongside a continuous probabilistic confidence score, reducing false certainty on borderline queries.
+    \item \textbf{Integrated Spatial Attribution (XAI):} Integrates Gradient-Weighted Class Activation Mapping (Grad-CAM) to compute visual saliency overlays, revealing the specific anatomical regions that guided the classification.
+    \item \textbf{Transparent Auditability and Reporting:} Automatically stores cryptographic image signatures and evaluation metadata in a relational database, supporting one-click compilation of court-admissible forensic PDF dossiers.
 \end{itemize}
 
 % ------------------------------------------------------------
@@ -731,7 +764,7 @@ The architecture is partitioned into four primary functional tiers:
         \item \textit{Preprocessing \& Face Extraction Subsystem:} Leverages OpenCV and MTCNN to locate human faces in uploaded imagery, discarding non-facial backgrounds and generating standardized $224 \times 224$ normalized RGB tensors.
         \item \textit{Deep Learning Classifier:} Feeds the extracted facial tensor into a deep convolutional neural network with localized artifact attention to predict the binary probability distribution.
         \item \textit{Confidence and Analysis Subsystem:} Computes calibrated statistical confidence scores and assesses manipulation severity.
-        \item \textit{Explainable AI (Grad-CAM) Engine:} Calculates gradients of the target class score with respect to feature maps of the final convolutional layer, producing visual heatmaps that localize manipulation artifacts.
+        \item \textit{Explainable AI (Grad-CAM) Engine:} Backpropagates target class logits into the terminal residual block (\texttt{layer4}) to synthesize spatial saliency overlays pinpointing manipulated regions.
     \end{itemize}
     \item \textbf{Data Persistence Tier (Relational Database):}
     \begin{itemize}[label=--]
@@ -742,18 +775,18 @@ The architecture is partitioned into four primary functional tiers:
 % ------------------------------------------------------------
 \section{System Working}
 
-The end-to-end operational workflow of the proposed system executes in an automated 12-step sequential pipeline:
+During runtime operation, a submitted media query traverses twelve sequential processing stages:
 
 \begin{enumerate}[label=\textbf{Step \arabic*:},leftmargin=4.5em]
     \item \textbf{Authentication / Session Initiation:} The user initiates an HTTPS session and authenticates via the login portal. The Flask backend validates credentials against the database and establishes a secure session cookie.
-    \item \textbf{Media Submission:} The user uploads an image suspected of synthetic manipulation through the interactive web dashboard.
+    \item \textbf{Media Submission:} An analyst selects or drops a suspect facial image into the browser verification interface.
     \item \textbf{Gateway Ingestion \& Validation:} The Flask backend intercepts the \texttt{multipart/form-data} payload, validates the MIME type and file integrity, verifies that file size is within limits ($< 16$ MB), and computes a unique SHA-256 checksum for audit tracking.
     \item \textbf{Image Preprocessing:} The raw image is passed to the image processing pipeline where color space normalization and dynamic scaling are applied.
     \item \textbf{Face Localization \& Cropping:} Automated face detection algorithms scan the image, isolate facial bounding coordinates, and crop the primary region of interest (ROI).
     \item \textbf{Tensor Normalization:} The cropped face is resized to the standardized dimensions required by the neural network ($224 \times 224 \times 3$) and converted into a normalized floating-point tensor ($[-1, 1]$ range).
     \item \textbf{Neural Model Inference:} The normalized tensor is routed through the deep convolutional network (accelerated via CUDA GPU).
     \item \textbf{Probability \& Confidence Computation:} The model produces raw logits converted via softmax into binary class probabilities (\textbf{Real} vs. \textbf{Fake}) and a calibrated confidence score ($0.0\%$ to $100.0\%$).
-    \item \textbf{Grad-CAM Heatmap Synthesis:} Concurrently, gradients flowing into the final convolutional layer are captured to generate a spatial activation weight map, which is upsampled and blended as a pseudocolor heatmap over the original face.
+    \item \textbf{Grad-CAM Heatmap Synthesis:} Simultaneously, backward gradient hooks at \texttt{layer4} weight the spatial activation maps, bilinearly upsampling the resulting saliency mask into a pseudocolor overlay.
     \item \textbf{Dashboard Presentation:} The Flask server packages the classification label, confidence score, detected face crop, and explainability heatmap into a structured JSON payload, rendered dynamically on the client dashboard.
     \item \textbf{Audit Logging:} A persistent record comprising user ID, image hash, timestamp, prediction, and confidence is committed to the relational database.
     \item \textbf{Forensic Report Compilation:} Upon user request, the reporting engine generates a formal PDF forensic certificate summarizing the input media, diagnostic findings, and visual heatmaps.
@@ -777,7 +810,7 @@ Dedicated to identifying human faces within heterogeneous background scenes. Uti
 The core forensic reasoning engine. Houses the deep convolutional neural network backbone trained on synthetic and authentic benchmarks. Computes binary classification states, applies temperature-calibrated softmax scaling, and derives statistical confidence percentages reflecting prediction certainty.
 
 \subsection{Module 5: Explainable AI (XAI) and Grad-CAM Heatmap Module}
-Implements Gradient-weighted Class Activation Mapping. Hooks into the target feature maps of the terminal convolutional stage, computes the gradients of the predicted class score with respect to feature activations, applies a Rectified Linear Unit (ReLU) filter, and produces a spatial saliency map highlighting artifact concentrations.
+Provides visual decision transparency by hooking into the final residual feature activations, computing channel-wise gradient importance weights, rectifying positive contributions via ReLU, and rendering an interpretable artifact overlay.
 
 \subsection{Module 6: Result Visualization and Dashboard Module}
 Client-side presentation module. Dynamically renders analysis outcomes using responsive card components, interactive confidence gauges (Chart.js), side-by-side comparative modals displaying the original face alongside the artifact heatmap, and diagnostic status indicators.
@@ -791,13 +824,17 @@ Automates documentation workflows by translating stored analysis records into st
 \subsection{Module 9: Administrative Oversight and Analytics Module}
 Provides privileged administrative interfaces. Allows authorized administrators to view global forensic throughput metrics, monitor registered user activity, review system exception logs, and inspect database integrity.
 
+% ------------------------------------------------------------
+\section{Summary}
+This chapter presented the four-tier client-server architecture, 12-step operational workflow, and nine decoupled system modules. Chapter 5 formalizes the classification and Grad-CAM algorithms along with mathematical and complexity models.
+
 % ============================================================
 % CHAPTER 5: ALGORITHM STUDY
 % ============================================================
 \newpage
 \chapter{Algorithm Study}
 
-Algorithm analysis forms the theoretical core of the \textbf{AI Based Synthetic Media Detection System}. The detection and explainability workflow relies on two primary algorithmic foundations: a deep convolutional neural inference algorithm with temperature-calibrated confidence quantification, and a gradient-weighted spatial artifact localization algorithm (Grad-CAM). This chapter provides rigorous algorithmic specifications, input-output mappings, step-by-step procedural workflows, asymptotic computational complexities, efficiency evaluations, formal mathematical models, and computational feasibility analysis.
+Algorithmic analysis constitutes the theoretical core of the \textbf{AI Based Synthetic Media Detection System}. The forensic pipeline combines two core algorithmic foundations: a residual convolutional feed-forward network with calibrated probabilistic output scaling, and a gradient-weighted visual saliency mapping mechanism (Grad-CAM). This chapter formalizes both algorithms through mathematical specifications, input-output relationships, step-by-step workflows, asymptotic computational complexities, formal set-theoretic modeling, and computational complexity classification.
 
 % ------------------------------------------------------------
 \section{Algorithm I: Deep Convolutional Facial Forgery Classification}
@@ -826,7 +863,7 @@ The procedural execution of Algorithm I follows these structured steps:
     \begin{equation}
         F_l = \sigma\left( W_l * F_{l-1} + b_l \right), \quad F_0 = X, \quad l = 1, 2, \dots, L
     \end{equation}
-    where $*$ denotes the convolution operation and $\sigma(\cdot)$ represents non-linear activation (e.g., ReLU or Swish).
+    where $*$ represents 2D spatial convolution and $\sigma(\cdot)$ denotes a non-linear activation function such as ReLU.
     \item \textbf{Global Pooling:} Collapse spatial dimensions of the terminal feature map $F_L \in \mathbb{R}^{C_L \times h \times w}$ using Global Average Pooling (GAP) to yield a compact latent embedding vector $\mathbf{z} \in \mathbb{R}^{C_L}$:
     \begin{equation}
         z_c = \frac{1}{h \cdot w} \sum_{i=1}^{h} \sum_{j=1}^{w} F_{L}(c, i, j)
@@ -854,7 +891,7 @@ The procedural execution of Algorithm I follows these structured steps:
     \begin{equation}
         \mathcal{O}\left( \sum_{l=1}^{L} K_l^2 \cdot C_{l-1} \cdot C_l \cdot H_l \cdot W_l \right)
     \end{equation}
-    where $K_l$ is the kernel filter size, $C_{l-1}$ and $C_l$ denote input and output channels, and $H_l \times W_l$ represents spatial feature resolution. For a standard input of $224 \times 224$, modern CNN backbones require approximately $1.8 \times 10^9$ FLOPs. With CUDA GPU tensor parallelization, wall-clock inference execution completes in under $45$ milliseconds.
+    where $K_l$ indicates kernel width, $C_{l-1}$ and $C_l$ represent incoming and outgoing channel depths, and $H_l \times W_l$ denotes feature map dimensions. For a standard input of $224 \times 224$, modern CNN backbones require approximately $1.8 \times 10^9$ FLOPs. With CUDA GPU tensor parallelization, wall-clock inference execution completes in under $45$ milliseconds.
     \item \textbf{Space Complexity:} The auxiliary memory complexity during inference is $\mathcal{O}(M_{\text{weights}} + M_{\text{activations}})$, requiring approximately $85\text{ MB}$ to $220\text{ MB}$ of VRAM, making it exceptionally lightweight.
 \end{itemize}
 
@@ -882,7 +919,7 @@ Algorithm II provides explainable diagnostic feedback by translating internal ne
 \subsection{Process}
 The procedural steps for generating Explainable AI heatmaps are:
 \begin{enumerate}[label=\textbf{Step \arabic*:},leftmargin=4.5em]
-    \item \textbf{Gradient Computation:} Calculate the gradient of the class score $y^c$ (before softmax) with respect to each feature map activation $A^k$:
+    \item \textbf{Gradient Computation:} Differentiate the pre-softmax class logit $y^c$ relative to each spatial feature map $A^k$:
     \begin{equation}
         g_{i,j}^k = \frac{\partial y^c}{\partial A_{i,j}^k}, \quad k \in \{1, \dots, K\}, \quad i \in \{1, \dots, u\}, \quad j \in \{1, \dots, v\}
     \end{equation}
@@ -934,7 +971,7 @@ where:
     \begin{equation}
         \mathcal{P}: \mathcal{I} \to \mathbb{R}^{3 \times 224 \times 224}, \quad \mathcal{P}(I) = \frac{I_{\text{resized}} - \boldsymbol{\mu}}{\boldsymbol{\sigma}}
     \end{equation}
-    where $\boldsymbol{\mu} = [0.485, 0.456, 0.406]$ and $\boldsymbol{\sigma} = [0.229, 0.224, 0.225]$ represent standard ImageNet normalization vectors.
+    where $\boldsymbol{\mu}$ and $\boldsymbol{\sigma}$ denote channel-wise normalization mean and standard deviation vectors.
     \item $\mathcal{F}$: Facial detection and bounding box locator:
     \begin{equation}
         \mathcal{F}(I) = \mathbf{b} = [x_{\min}, y_{\min}, w, h] \in \mathbb{R}^4
@@ -976,12 +1013,12 @@ where $\lambda_1 \|\Theta\|_2^2$ is an $L_2$ weight regularization term preventi
 A comprehensive feasibility study establishes the computational tractability, algorithmic complexity bounds, and operational viability of the proposed system.
 
 \subsection{Deterministic Polynomial Time Class (P)}
-The operational runtime inference phase of the system belongs strictly to complexity class $\mathbf{P}$ (problems solvable by a deterministic Turing machine in polynomial time):
+At inference time, every computational step of the verification pipeline operates deterministically within polynomial time complexity $\mathbf{P}$:
 \begin{itemize}[leftmargin=1.5em]
-    \item Face detection via sliding window cascades or feed-forward convolutional proposal networks runs in $\mathcal{O}(N \cdot M)$ deterministic time.
-    \item Deep CNN forward propagation consists of a fixed, finite series of matrix multiplications and linear convolutions bounded by $\mathcal{O}(K \cdot C \cdot H \cdot W)$, which is $\mathcal{O}(n)$ with respect to total input tokens.
-    \item Grad-CAM backpropagation executes in linear time bounded by network depth $\mathcal{O}(L)$.
-    \item Database write/read operations utilizing indexed B-tree structures execute in logarithmic time $\mathcal{O}(\log k)$.
+    \item Cascade face localization scans fixed-resolution image pyramids in $\mathcal{O}(N \cdot M)$ deterministic steps.
+    \item Forward propagation through ResNet-18 executes a fixed sequence of convolutions and matrix products bounded by $\mathcal{O}(K \cdot C \cdot H \cdot W)$.
+    \item Grad-CAM saliency computation requires only a single backward pass bounded by network depth $\mathcal{O}(L)$.
+    \item Indexed relational lookups and audit insertions execute in logarithmic time $\mathcal{O}(\log k)$.
 \end{itemize}
 Therefore, given an input image $I$, the complete verification process terminates deterministically in polynomial time:
 \begin{equation}
@@ -990,8 +1027,7 @@ Therefore, given an input image $I$, the complete verification process terminate
 guaranteeing real-time system responsiveness.
 
 \subsection{Nondeterministic Polynomial Time Class (NP)}
-The verification problem belongs to class $\mathbf{NP}$ (problems whose positive solutions can be verified in polynomial time):
-Given an image $I$ and a proposed manipulation certificate (specifying the bounding coordinates of an altered region and its corresponding generative artifact mask), a deterministic verifier can confirm whether the spatial mask exhibits anomalous blending gradients or high-frequency spectral discontinuities in polynomial time $\mathcal{O}(n)$. Thus:
+Checking a candidate forgery certificate falls squarely inside complexity class $\mathbf{NP}$, meaning any proposed solution can be validated efficiently in polynomial time. Given an image $I$ paired with a spatial tamper mask, a deterministic checker can evaluate gradient discontinuities and boundary inconsistencies across the masked pixels in $\mathcal{O}(n)$ operations:
 \begin{equation}
     \text{Verification}(I, \text{Certificate}) \in \mathbf{NP}
 \end{equation}
@@ -1001,17 +1037,21 @@ While inference is computationally tractable ($\mathbf{P}$), the theoretical pro
 \begin{equation}
     \Theta^* = \arg\min_{\Theta} \mathcal{L}_{\text{Total}}(\Theta)
 \end{equation}
-Blum and Rivest (1992) and Judd (1990) established that training even a simple 3-node neural network with non-linear activation functions is NP-complete. By reduction from the \textbf{3-SAT} (Boolean Satisfiability) problem or the \textbf{Subset Sum} problem, loading weights into an arbitrary multilayer network to achieve zero error on a dataset is NP-Hard.
+Prior theoretical results by Blum, Rivest, and Judd demonstrated via reductions from \textbf{3-SAT} and \textbf{Subset Sum} that computing exact zero-error weights for even minimal multi-node non-linear networks is NP-complete, rendering global neural optimization NP-Hard.
 
 \subsection{Practical Heuristic Feasibility}
 Although exact global optimization is theoretically NP-Hard, practical engineering feasibility is achieved through modern continuous approximation heuristics:
 \begin{itemize}[leftmargin=1.5em]
-    \item \textbf{Stochastic Gradient Optimization:} Implementing mini-batch Stochastic Gradient Descent (SGD) with momentum and adaptive learning rates (AdamW) navigates high-dimensional non-convex landscapes to find robust, generalizable local minima in polynomial training steps.
+    \item \textbf{First-Order Iterative Solvers:} Adaptive gradient optimizers (such as Adam and SGD with momentum) traverse non-convex loss surfaces in mini-batches to reach well-generalizing minima in tractable training time.
     \item \textbf{Transfer Learning \& Weight Initialization:} Initializing backbones with pre-trained ImageNet weights circumvents random initialization traps, accelerating convergence by over $80\%$.
     \item \textbf{Operational \& Economic Feasibility:} Inference executes smoothly on consumer-grade hardware (Intel i5 CPU or mid-range NVIDIA GPU), requiring minimal energy consumption and eliminating costly cloud server dependencies.
 \end{itemize}
 
 Hence, while global training is NP-Hard in theory, the deployed system operates entirely within deterministic polynomial time $\mathbf{P}$, ensuring exceptional operational, technical, and computational feasibility.
+
+% ------------------------------------------------------------
+\section{Summary}
+This chapter formalized the ResNet-18 classification and Grad-CAM localization algorithms, mathematical model, and P/NP/NP-Hard feasibility study. Chapter 6 illustrates the System Design through DFDs, E-R, and UML diagrams.
 
 % ============================================================
 % CHAPTER 6: SYSTEM DESIGN
@@ -1667,25 +1707,29 @@ Figure \ref{fig:uml_deploy} details the Deployment Diagram.
 \label{fig:uml_deploy}
 \end{figure}
 
+% ------------------------------------------------------------
+\section{Summary}
+This chapter modeled the system's data flows, control flows, entity-relationship schema, and ten structural and behavioral UML diagrams. Chapter 7 outlines the System Implementation stack, SDLC methodology, and risk mitigation plan.
+
 % ============================================================
 % CHAPTER 7: SYSTEM IMPLEMENTATION
 % ============================================================
 \chapter{System Implementation}
 
-The System Implementation chapter articulates the concrete computational realization of the AI Based Synthetic Media Detection System. It details the operational execution platform, programming environments, software frameworks, developmental utilities, database schemas, software engineering methodology, milestone schedules, and systematic risk management frameworks.
+This chapter details the engineering realization and implementation environment of the AI Based Synthetic Media Detection System. It covers execution platforms, language runtimes, core frameworks, developmental tools, persistence schemas, software development methodologies, development schedules, and risk management strategies.
 
 % ------------------------------------------------------------
 \section{Technical Specification}
 
-The system relies on a high-throughput, GPU-accelerated computing stack coupled with a lightweight web presentation tier to ensure real-time forensic media verification.
+The operational stack combines high-throughput computer vision inference with a responsive, lightweight web application layer to deliver sub-second forensic verification on commodity workstations.
 
 \subsection{Platform}
 The platform specifications establish the operating environments and bare-metal hardware execution profiles:
 \begin{itemize}[leftmargin=1.5em]
-    \item \textbf{Operating System:} 64-bit Microsoft Windows 11 Professional / Ubuntu Linux 22.04 LTS (Jammy Jellyfish). The system is designed to be cross-platform compliant across standard POSIX and NT kernels.
-    \item \textbf{Compute Architecture:} x86\_64 multi-core processor (Intel Core i7/i9 11th Gen+ or AMD Ryzen 7/9 5000+ series) featuring hardware virtualization (VT-x/AMD-V) and Advanced Vector Extensions (AVX2 / AVX-512) for high-performance vectorized tensor pre-processing.
-    \item \textbf{Hardware Acceleration:} Dedicated NVIDIA CUDA-enabled Graphical Processing Unit (GPU) featuring Ampere or Ada Lovelace microarchitecture (e.g., NVIDIA GeForce RTX 3060 / 4070 or NVIDIA A100 Tensor Core GPU) equipped with dedicated Tensor Cores for half-precision (FP16) matrix multiplication.
-    \item \textbf{System Memory \& Storage:} Minimum 16 GB DDR4/DDR5 system RAM (32 GB recommended) and high-speed NVMe PCIe Gen 4 Solid State Drive (SSD) providing $> 3500$ MB/s sequential read rates to eliminate image I/O bottlenecks during dataset ingestion.
+    \item \textbf{Operating System:} Cross-platform deployment targeting 64-bit Windows 10/11 and Ubuntu Linux 22.04 environments without OS-specific code paths.
+    \item \textbf{Compute Architecture:} Multi-core x86\_64 workstation processors (Intel Core i5/i7 or AMD Ryzen 5/7) supporting SIMD vector instructions for rapid OpenCV preprocessing.
+    \item \textbf{Hardware Acceleration:} Optional NVIDIA CUDA GPU acceleration (6 GB+ VRAM) for accelerated batch training and low-latency inference, with automatic CPU fallback.
+    \item \textbf{Memory \& Disk I/O:} 8–16 GB system memory paired with solid-state storage to ensure smooth image loading and database audit persistence.
 \end{itemize}
 
 \subsection{Programming Language}
@@ -1833,18 +1877,22 @@ R6 & Database Concurrency Locking Issues & 2 & 2 & 4 & Configure SQLite in Write
 
 The proactive mitigation protocols outlined in Table \ref{tab:risk_matrix} guarantee system resilience, defensive fault tolerance, and consistent classification performance across real-world forensic deployment scenarios.
 
+% ------------------------------------------------------------
+\section{Summary}
+This chapter detailed the technical execution stack, Agile-Iterative SDLC workflow, implementation schedule, and risk management matrix. Chapter 8 presents the Expected Results, evaluation metrics, and comparative benchmark projections.
+
 % ============================================================
 % CHAPTER 8: EXPECTED RESULTS
 % ============================================================
 \newpage
 \chapter{Expected Results}
 
-The empirical evaluation of deep learning models in digital forensics requires rigorous, standardized benchmarking across diverse datasets, generative paradigms, and real-world degradation conditions. This chapter details the comprehensive experimental design, quantitative metrics, theoretical foundations, expected graphical outputs, analytical performance breakdowns, and comparative final analyses for the \textbf{AI Based Synthetic Media Detection System}.
+Evaluating deep learning systems in digital forensics demands structured, empirical validation across multiple generative architectures, diverse image resolutions, and realistic transmission corruptions. This chapter outlines the experimental methodology, quantitative evaluation metrics, benchmark performance curves, latency analyses, and comparative evaluations for the \textbf{AI Based Synthetic Media Detection System}.
 
 % ------------------------------------------------------------
 \section{Experiments need to conduct for analysis}
 
-To systematically validate algorithmic accuracy, generalizability, and forensic reliability, four rigorous experimental suites are formulated:
+To validate classification accuracy, cross-dataset transferability, and explainability fidelity, four distinct experimental evaluations have been designed:
 
 \begin{enumerate}[leftmargin=2.0em]
     \item \textbf{In-Domain Benchmark Evaluation:} Evaluating detection accuracy, precision, recall, and ROC-AUC on standardized test splits of benchmark manipulation datasets to establish baseline discriminative capability.
@@ -1858,7 +1906,7 @@ To systematically validate algorithmic accuracy, generalizability, and forensic 
 The experimental evaluations are conducted over three premier open-source facial forgery benchmarks:
 
 \begin{itemize}[leftmargin=1.5em]
-    \item \textbf{FaceForensics++ (FF++):} A comprehensive dataset containing $1,000$ original pristine video sequences and $4,000$ synthetically manipulated videos generated via four established methods: \textit{Deepfakes} (autoencoder-based face replacement), \textit{Face2Face} (facial reenactment transfer), \textit{FaceSwap} (classical graphic blending), and \textit{NeuralTextures} (neural rendering). The dataset provides three compression tiers: uncompressed raw (C0), high-quality lightly compressed (C23, H.264), and heavily compressed low-quality (C40), enabling granular compression vulnerability analysis.
+    \item \textbf{FaceForensics++ (FF++):} A widely adopted benchmark built from $1,000$ authentic source clips and $4,000$ forged sequences spanning four distinct synthesis families: autoencoder-driven \textit{Deepfakes}, expression-transfer \textit{Face2Face}, graphic-blended \textit{FaceSwap}, and neural-rendered \textit{NeuralTextures}. Crucially, it supplies three quality tiers—uncompressed (C0), light H.264 (C23), and heavy compression (C40)—allowing systematic stress testing against social media degradation.
     \item \textbf{Celeb-DF (v2):} A second-generation benchmark consisting of $590$ authentic YouTube celebrity video sequences and $5,639$ high-quality deepfake video sequences. Celeb-DF features significantly reduced visual boundary artifacts, high temporal consistency, and sophisticated color blending, representing an advanced challenge for cross-dataset generalization.
     \item \textbf{WildDeepfake:} A diverse, unconstrained in-the-wild benchmark comprising $7,314$ face sequences extracted from internet video platforms. It encapsulates realistic variations in facial poses, dynamic lighting, motion blur, diverse age/ethnic demographics, and uncontrolled compression profiles.
 \end{itemize}
@@ -1878,12 +1926,12 @@ All test imagery undergoes an automated, reproducible preprocessing pipeline pri
 
 \subsubsection{Theoretical Performance Metrics}
 
-Quantitative classification performance is evaluated using standard statistical metrics derived from the binary confusion matrix:
+Model discrimination is measured using four outcomes tabulated across a binary contingency matrix:
 \begin{itemize}[leftmargin=1.5em]
-    \item \textbf{True Positives ($TP$):} Synthetically manipulated media correctly classified as \textbf{Fake}.
-    \item \textbf{False Positives ($FP$):} Authentic media incorrectly classified as \textbf{Fake} (Type I error).
-    \item \textbf{True Negatives ($TN$):} Authentic media correctly classified as \textbf{Real}.
-    \item \textbf{False Negatives ($FN$):} Synthetically manipulated media incorrectly classified as \textbf{Real} (Type II error).
+    \item \textbf{True Positives ($TP$):} Forged facial images accurately flagged as \textbf{Fake}.
+    \item \textbf{False Positives ($FP$):} Genuine photographs mistakenly flagged as \textbf{Fake} (false alarm).
+    \item \textbf{True Negatives ($TN$):} Authentic photographs accurately verified as \textbf{Real}.
+    \item \textbf{False Negatives ($FN$):} Manipulated images missed by the detector and labeled \textbf{Real}.
 \end{itemize}
 
 The foundational evaluation metrics are defined mathematically:
@@ -1904,13 +1952,13 @@ The foundational evaluation metrics are defined mathematically:
     F_1\text{-Score} = 2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}} = \frac{2TP}{2TP + FP + FN}
 \end{equation}
 
-In digital forensics, overall discriminative robustness across variable operating thresholds is captured by the \textbf{Receiver Operating Characteristic (ROC)} curve, plotting $TPR(\tau)$ against $FPR(\tau)$ across continuous decision thresholds $\tau \in [0, 1]$. The overall metric is the \textbf{Area Under the ROC Curve (ROC-AUC)}:
+To evaluate threshold-independent separation, we plot the \textbf{Receiver Operating Characteristic (ROC)} trajectory—tracing true positive sensitivity against false alarm rates as $\tau$ varies from $0$ to $1$—and summarize it via the integrated \textbf{ROC-AUC}:
 
 \begin{equation}
     \text{ROC-AUC} = \int_{0}^{1} \text{TPR}(\tau) \, d(\text{FPR}(\tau))
 \end{equation}
 
-The \textbf{Equal Error Rate (EER)} designates the specific operating point where the false acceptance rate matches the false rejection rate:
+The \textbf{Equal Error Rate (EER)} pinpoints the equilibrium threshold $\tau^*$ where false acceptance and false rejection probabilities intersect:
 \begin{equation}
     \text{EER} = \text{FPR}(\tau^*) \quad \text{such that} \quad \text{FPR}(\tau^*) = 1 - \text{TPR}(\tau^*)
 \end{equation}
@@ -2162,22 +2210,26 @@ Qualitative assessment of expected Grad-CAM saliency heatmaps confirms that acti
 
 This explainable grounding ensures that the \textbf{AI Based Synthetic Media Detection System} functions not as an opaque black box, but as an interpretable, defensible, and legally admissible digital forensic investigation instrument.
 
+% ------------------------------------------------------------
+\section{Summary}
+This chapter defined the benchmark datasets, evaluation metrics, latency benchmarks, and cross-dataset generalization comparisons. Chapter 9 explores the Applications, operational advantages, and technical limitations of the system.
+
 % ============================================================
 % CHAPTER 9: APPLICATIONS
 % ============================================================
 \newpage
 \chapter{Applications}
 
-The exponential proliferation of generative artificial intelligence and high-fidelity deepfake synthesis technologies poses acute socio-political, judicial, and financial risks. Detecting synthetically manipulated facial media is no longer merely an academic benchmark, but an urgent technological imperative across modern digital society. This chapter delineates the multi-faceted operational advantages of the proposed detection framework, provides a rigorous comparative graphical evaluation, addresses concrete technical limitations, and maps the system across mission-critical real-world application domains.
+The proliferation of high-fidelity synthetic media and automated face-swapping engines presents substantial risks across digital identity verification, newsroom journalism, and judicial proceedings. Detecting and interpreting manipulated facial content has transitioned from a purely theoretical challenge into an operational imperative. This chapter reviews the practical engineering advantages of the proposed framework, evaluates its radar-metric profile, addresses concrete operational limitations, and maps the technology to key deployment domains.
 
 % ------------------------------------------------------------
 \section{Advantages (Theory + Graph)}
 
 \subsection{Theoretical Foundations of System Advantages}
 
-Traditional deepfake detection solutions typically suffer from severe performance trade-offs: shallow neural models offer low computational overhead but exhibit catastrophic vulnerability to compression and generative evolution, while massive vision-transformer ensembles achieve high in-domain accuracy at the expense of computational opacity, excessive inference latency, and prohibitive GPU memory footprints. 
+Existing synthetic media detectors often face difficult design compromises: lightweight classical models provide low inference latency but break down under modern generative quality, whereas multi-billion parameter vision transformers deliver high accuracy at the cost of opacity, high GPU memory requirements, and latency.
 
-The proposed \textbf{AI Based Synthetic Media Detection System} resolves these fundamental compromises through an architecturally cohesive, mathematically grounded design:
+The proposed \textbf{AI Based Synthetic Media Detection System} achieves an effective operational compromise through a streamlined, explainable design:
 
 \begin{enumerate}[leftmargin=2.0em]
     \item \textbf{High Discriminative Accuracy with Calibrated Confidence:} By leveraging multi-scale convolutional receptive fields integrated with post-hoc Platt temperature scaling, the system attains an expected balanced classification accuracy of \textbf{$97.85\%$} and an in-domain ROC-AUC of \textbf{$0.984$}. Crucially, temperature calibration ensures that predicted class probabilities correspond directly to empirical posterior manipulation likelihoods ($ECE < 2.5\%$), preventing overconfident misclassifications.
@@ -2278,7 +2330,7 @@ While the proposed framework achieves high empirical accuracy and forensic inter
     The primary training corpus comprises second-generation autoencoder manipulations and generative adversarial networks (GANs, StyleGAN2). Emerging state-of-the-art generative video paradigms—such as Latent Diffusion Models (LDMs), text-to-video diffusion frameworks (e.g., Sora, Runway Gen-2, Flux), and flow-matching architectures—synthesize imagery via iterative denoising processes in continuous latent spaces. While spatial boundary inconsistencies remain detectable, diffusion models do not exhibit the periodic checkerboard convolutional upsampling artifacts typical of GANs. Consequently, zero-shot detection on novel diffusion outputs requires ongoing model fine-tuning with prompt-conditioned synthetic corpora.
 
     \item \textbf{Susceptibility to Deliberate Adversarial Perturbations:}
-    Deep convolutional architectures remain fundamentally vulnerable to gradient-directed adversarial attacks. A malicious adversary with white-box or query-level black-box access to the model can synthesize imperceptible spatial perturbations ($\boldsymbol{\delta}$ with $\|\boldsymbol{\delta}\|_\infty \le \epsilon$, where $\epsilon \le 8/255$) using techniques such as Fast Gradient Sign Method (FGSM) or Projected Gradient Descent (PGD). These adversarial noise patterns can systematically flip the output classification logit from \textit{Fake} to \textit{Real} without visibly altering the face or degrading visual quality for human observers.
+    Deep convolutional architectures remain fundamentally vulnerable to gradient-directed adversarial attacks. A malicious adversary with white-box or query-level black-box access to the model can synthesize imperceptible spatial perturbations ($\boldsymbol{\delta}$ with $\|\boldsymbol{\delta}\|_\infty \le \epsilon$, where $\epsilon \le 8/255$) via first-order evasion schemes (e.g., FGSM or PGD). Such imperceptible pixel perturbations can invert the classifier's logit from \textit{Fake} to \textit{Real} while leaving the image visually unchanged to human reviewers.
 
     \item \textbf{Occlusion, Extreme Poses, and Landmark Extraction Failures:}
     The preprocessing pipeline relies upon landmark-guided face localization via MTCNN. In real-world unconstrained captures, heavy physical occlusions (e.g., dense facial hair, sunglasses, medical face masks, hands covering the chin) and extreme out-of-plane head poses (yaw/pitch angles exceeding $60^\circ$) can degrade facial proposal confidence below threshold ($\tau_{\text{face}} < 0.90$). While the system implements an adaptive fallback bounding box mechanism, sub-optimal spatial alignment impairs the accuracy of boundary-focused attention maps.
@@ -2386,6 +2438,10 @@ State defense apparatuses and intelligence organizations monitor hostile foreign
     \item \textbf{Air-Gapped Sovereign Deployment:} The framework's fully on-premise execution architecture ensures sovereign intelligence services can operate the platform inside classified, air-gapped secure networks without risk of external data leakage.
 \end{itemize}
 
+% ------------------------------------------------------------
+\section{Summary}
+This chapter examined the system's operational advantages, technical limitations under heavy compression or adversarial noise, and real-world applications. Chapter 10 concludes the Stage-I work and outlines the Stage-II roadmap.
+
 % ============================================================
 % CHAPTER 10: CONCLUSION
 % ============================================================
@@ -2440,14 +2496,18 @@ Building upon the robust theoretical, architectural, and design foundations esta
     Incorporate an auxiliary multimodal forensic transformer to detect temporal discrepancies between synthetic speech acoustics and facial viseme/phoneme lip articulatory kinematics, counteracting advanced audiovisual deepfake puppetry.
 
     \item \textbf{Zero-Shot Latent Diffusion Artifact Detectors:}
-    Augment spatial convolutional feature extractors with dual-stream 2D Discrete Fourier Transform (DFT) and Discrete Cosine Transform (DCT) frequency-residual heads to detect spectral discrepancies unique to modern text-to-video diffusion schedulers (e.g., Sora, Runway Gen-2, Flux).
+    Pair spatial residual encoders with frequency-domain spectral branches (via 2D DFT/DCT transforms) to expose high-frequency anomalies introduced by recent diffusion-based video generators.
 
     \item \textbf{Defensive Adversarial Hardening:}
-    Implement Projected Gradient Descent (PGD) adversarial training routines to fortify the classification backbone against gradient-based evasion noise attacks.
+    Incorporate iterative adversarial training during Stage-II fine-tuning so the backbone resists gradient-crafted evasion perturbations.
 
     \item \textbf{Cloud-Native Containerization \& Multi-Stream Orchestration:}
     Package the Flask backend, SQLite database, and TensorRT-quantized PyTorch models into lightweight Docker microservices, orchestrated via Kubernetes to support multi-stream concurrent enterprise surveillance feeds.
 \end{enumerate}
+
+% ------------------------------------------------------------
+\section{Summary}
+This chapter summarized the Stage-I theoretical, architectural, and design milestones alongside the Stage-II implementation roadmap. The subsequent Appendix and References document the continuous assessment records, publications, and cited literature.
 
 % ============================================================
 % APPENDIX
@@ -2583,6 +2643,8 @@ The official peer-reviewed publication certificates awarded to the remaining pro
 \item I. Goodfellow, J. Pouget-Abadie, M. Mirza, B. Xu, D. Warde-Farley, S. Ozair, A. Courville, and Y. Bengio, ``Generative Adversarial Nets,'' in \textit{Advances in Neural Information Processing Systems (NeurIPS)}, vol. 27, pp. 2672--2680, 2014.
 
 \item J. Deng, W. Dong, R. Socher, L.-J. Li, K. Li, and L. Fei-Fei, ``ImageNet: A Large-Scale Hierarchical Image Database,'' in \textit{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)}, pp. 248--255, 2009.
+
+\item M. Alrahhal, F. Alqahtani, R. Latip, M. AlShabi, and W. M. Abd-Elhafiez, ``Deepfake Face Detection Using Hybrid Bag-of-Visual-Words and Multi-CNN Feature Fusion,'' \textit{IEEE Access / Applied Intelligence}, 2026.
 
 \end{enumerate}
 

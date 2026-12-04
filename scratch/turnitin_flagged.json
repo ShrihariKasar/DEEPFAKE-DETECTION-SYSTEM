@@ -1,0 +1,880 @@
+[
+  {
+    "page": 11,
+    "matches": [
+      "DepartmentofArtificialIntelligenceandDataScienceEngineering"
+    ]
+  },
+  {
+    "page": 12,
+    "matches": [
+      "backboneandGradient-WeightedClass",
+      "ActivationMapping(Grad-CAM)"
+    ]
+  },
+  {
+    "page": 13,
+    "matches": [
+      "Contents",
+      "Listof",
+      "Listof",
+      "1Introduction",
+      "1.6StrategyPlantoSolveProblem",
+      "LiteratureSurvey",
+      "2.1.",
+      "2.1.4ContributionofPaper2.....................",
+      "2.1.5Paper",
+      "ExistingSystem..............................",
+      "DrawbacksofExistingSystem......................",
+      "FutureWorkinExistingSystem(inall",
+      "3RequirementAnalysis",
+      "ofSystem.....................",
+      "3.2HardwareRequirements",
+      ".........................",
+      "3.3SoftwareRequirements",
+      "DepartmentofAI&DSEngineering"
+    ]
+  },
+  {
+    "page": 14,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "3.5Nonfunctional",
+      "3.5.1PerformanceRequirements",
+      "3.5.2",
+      "SafetyRequirements",
+      ".......................",
+      "3.5.3",
+      "SecurityRequirements",
+      "3.5.4",
+      "SoftwareQuality",
+      "3.5.5",
+      "forReuseofCode",
+      "3.5.6",
+      "4.3SystemWorking",
+      "Modules(ModularBreakdownStructure)................",
+      "4.4.1",
+      "Engineering"
+    ]
+  },
+  {
+    "page": 15,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "5.2.1",
+      "Input",
+      "Output",
+      "5.2.3Process",
+      "5.2.4Complexity",
+      "6.1DFDLevel",
+      "6.2DFDLevel",
+      "6.3DFDLevel",
+      "6.6UMLDiagrams",
+      "6.6.1",
+      "Diagram",
+      "6.6.2ActivityDiagram",
+      "6.6.3",
+      "Diagram",
+      "6.6.4",
+      "6.6.5",
+      "DepartmentofAI&DSEngineering"
+    ]
+  },
+  {
+    "page": 16,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "SequenceDiagram........................",
+      "7CommunicationDiagram.....................",
+      "8ComponentDiagram.......................",
+      "9PackageDiagram.........................",
+      "10DeploymentDiagram.......................",
+      "7SystemImplementation",
+      "7.1TechnicalSpecification..........................",
+      "7.1.1Platform..............................",
+      "7.1.2ProgrammingLanguage",
+      ".....................",
+      "7.1.3Framework............................",
+      "7.1.4DevelopmentTools........................",
+      "7.1.5Database",
+      ".............................",
+      "7.1.6OtherToolsRequired.......................",
+      "7.2SoftwareDevelopment",
+      "7.3SystemImplementationPlan",
+      "RiskManagement.........................",
+      "8ExpectedResults",
+      "8.1.",
+      "Expectedoutput1(Theory",
+      "8.1.",
+      "Analysis..............................",
+      "8.2FinalAnalysis",
+      "Engineering"
+    ]
+  },
+  {
+    "page": 17,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "10Conclusion",
+      "10.1Summaryof",
+      "10.2FutureWork"
+    ]
+  },
+  {
+    "page": 18,
+    "matches": [
+      "ListofFigures",
+      "4.1SystemArchitectureof",
+      "6.1DFDLevel",
+      "ContextDiagram)",
+      "DFDLevel",
+      "6UMLUseCaseDiagram.........................",
+      "Diagram..........................",
+      "Diagram...........................",
+      "Diagram",
+      "StateMachineDiagram......................",
+      "SequenceDiagram.........................",
+      "CommunicationDiagram.....................",
+      "ComponentDiagram........................",
+      "PackageDiagram..........................",
+      "DeploymentDiagram........................",
+      "DepartmentofAI&DSEngineering"
+    ]
+  },
+  {
+    "page": 19,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "Engineering",
+      "viii"
+    ]
+  },
+  {
+    "page": 20,
+    "matches": [
+      "ListofTables",
+      "2.1SummaryofRelatedResearch",
+      "1SystemHardwareRequirements.....................",
+      "SystemSoftwareRequirements",
+      "DepartmentofAI&DSEngineering"
+    ]
+  },
+  {
+    "page": 21,
+    "matches": [
+      "Introduction",
+      "deep",
+      "modelshas",
+      "generativeadversarialnetworks(GANs)",
+      "diffusionmodelscan",
+      "throughGradient-WeightedClassActiva-",
+      "tionMapping(Grad-CAM)",
+      "Engineering"
+    ]
+  },
+  {
+    "page": 22,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "ImplementGradient-WeightedClass"
+    ]
+  },
+  {
+    "page": 23,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 24,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 25,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 26,
+    "matches": [
+      "2.1TableofRelatedPapersReferred",
+      "Table"
+    ]
+  },
+  {
+    "page": 27,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "Table2.1:Summaryof",
+      "Research",
+      "Paper",
+      "2024IEEE/CVF",
+      "CVPR)",
+      "LAA-Net:",
+      "LocalizedArtifact",
+      "AttentionNetwork",
+      "Quality-Agnostic",
+      "Deepfake",
+      "Detection",
+      "SIDA:Social",
+      "MediaImage",
+      "Deepfake",
+      "Detection,",
+      "Localization&",
+      "Explanation",
+      "DeepfakeFace",
+      "2026",
+      "DetectionUsing",
+      "HybridBag-of-",
+      "Visual-Wordsand",
+      "Multi-CNNFusion",
+      "FaceForensics++:",
+      "LearningtoDetect",
+      "Manipulated",
+      "FacialImages",
+      "2019IEEE/CVF",
+      "FaceX-Rayfor",
+      "MoreGeneralFace",
+      "ForgeryDetection",
+      "2020IEEE/CVF",
+      "Title:LAA-Net:LocalizedArtifactAttentionNetworkforQuality-Agnosticand",
+      "GeneralizableDeepfakeDetection",
+      "Nguyen,",
+      "nition(CVPR),2024."
+    ]
+  },
+  {
+    "page": 28,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 29,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "andMulti-CNNFeatureFusion",
+      "DeepfakeFaceDetectionUsingHybridBag-of-Visual-WordsandMulti-",
+      "CNNFeatureFusion"
+    ]
+  },
+  {
+    "page": 30,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 31,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 33,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "thesystemisdesignedtooperate",
+      "hardware",
+      "detailedinTable",
+      "Table",
+      "Processor(CPU)",
+      "MinimumSpecification",
+      "RecommendedSpecification",
+      "IntelCorei5(8thGen)",
+      "Ryzen5",
+      "IntelCorei7",
+      "Gen+",
+      "AMDRyzen7",
+      "Cores)",
+      "Memory",
+      "(RAM)",
+      "8GBDDR4",
+      "16GBor",
+      "512GB/1TBNVMeM.2SSD"
+    ]
+  },
+  {
+    "page": 34,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "inTable3.2.",
+      "Table3.2:",
+      "Software",
+      "Component/Specification",
+      "OperatingSystem",
+      "Windows10/11(64-bit)",
+      "VisualizationGrad-CAM(Gradient-weightedClassActivationMapping)"
+    ]
+  },
+  {
+    "page": 35,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "Requirements",
+      "Non-functionalrequirements",
+      "qualitystandards,",
+      "thatensure"
+    ]
+  },
+  {
+    "page": 36,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "5.4SoftwareQualityAttributes",
+      "Thesystemmust",
+      "uptime"
+    ]
+  },
+  {
+    "page": 37,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "3.5.5RequirementsforReuseofCode"
+    ]
+  },
+  {
+    "page": 38,
+    "matches": [
+      "Gradient-WeightedClass",
+      "ActivationMapping(Grad-CAM)to",
+      "visual",
+      "thespecific",
+      "regions",
+      "theclassification."
+    ]
+  },
+  {
+    "page": 39,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "4.2SystemArchitecture",
+      "Figure4.1illustratesthe",
+      "architecture"
+    ]
+  },
+  {
+    "page": 40,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 41,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 42,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 43,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 44,
+    "matches": [
+      "whetheranimageis",
+      "Real)or",
+      "Fake)"
+    ]
+  },
+  {
+    "page": 45,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "featuremaps:",
+      "Fl=σ(Wl∗Fl−1+bl)",
+      "andσ(·)denotesanon-linear",
+      "activationfunction",
+      "ReLU.",
+      "spatialdimensionsofthe",
+      "featuremap",
+      "GlobalAveragePooling(GAP)to",
+      "latent",
+      "vectorz",
+      "(cid:88)",
+      "(cid:88)",
+      "i,j)",
+      "Cl−1·Cl·Hl·Wl"
+    ]
+  },
+  {
+    "page": 46,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "where",
+      "Cl−1andClrepresent",
+      "channel"
+    ]
+  },
+  {
+    "page": 47,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 48,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "whereµandσdenote",
+      "meanandstandarddeviation"
+    ]
+  },
+  {
+    "page": 49,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "(cid:88)",
+      "[yilog(ˆyi)+(1−yi)log(1−ˆyi)]",
+      "5.4FeasibilityStudy",
+      "Complete",
+      "NP-Hard"
+    ]
+  },
+  {
+    "page": 50,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 51,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 52,
+    "matches": [
+      "UnifiedModelingLanguage(UML)",
+      "structuralandbehavioraldiagrams.",
+      "alsoknownas",
+      "Diagram—models",
+      "system,",
+      "User/",
+      "ForensicAnalyst",
+      "System",
+      "Administrator",
+      "D1:RelationalDatabaseStore"
+    ]
+  },
+  {
+    "page": 53,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "User",
+      "D1:UsersStore",
+      "D2:LogsStore",
+      "D3:Weights"
+    ]
+  },
+  {
+    "page": 54,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "FaceROI",
+      "Tensor",
+      "StructuredOutputPackage(Verdict,Conf%,Heatmap)",
+      "4ControlFlowDiagram",
+      "TheControlFlowDiagram"
+    ]
+  },
+  {
+    "page": 55,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "START:SessionInitialized",
+      "Error:AccessDenied",
+      "UploadImageFile",
+      "Error:InvalidFile",
+      "MTCNNFaceDetection",
+      "Error:NoFaceFound",
+      "CNNInference&Grad-CAM",
+      "RenderDashboard&LogDB",
+      "5Entity-Relationship(E-R)Diagram",
+      "TheEntity-Relationship(E-R)Diagram"
+    ]
+  },
+  {
+    "page": 56,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "userid[PK]",
+      "username",
+      "id[PK]",
+      "userid[FK]"
+    ]
+  },
+  {
+    "page": 57,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "UnifiedModelingLanguage(UML)structuralandbehavioraldiagrams",
+      "UseCaseDiagram",
+      "TheUseCaseDiagramdefinestheinteractionsbetween",
+      "actorsand",
+      "systemcapabilities.",
+      "Figure6.6",
+      "UseCaseDiagram.",
+      "System",
+      "Register/Login",
+      "UploadMediaImage",
+      "RunReal/FakeDetection",
+      "User",
+      "ViewGrad-CAMHeatmap",
+      "DownloadPDFReport",
+      "ManageUsers&Logs",
+      "Figure6.6:",
+      "UseCaseDiagram"
+    ]
+  },
+  {
+    "page": 58,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "2ActivityDiagram",
+      "Activity",
+      "AuthenticateUser",
+      "UploadDigitalImage",
+      "Detect&CropFace",
+      "ExecuteCNNInference",
+      "SynthesizeGrad-CAMMap",
+      "CommitRecordtoDatabase",
+      "DisplayDashboardFindings",
+      "GeneratePDFReport",
+      "ActivityDiagram"
+    ]
+  },
+  {
+    "page": 59,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "ClassDiagram",
+      "TheClassDiagram",
+      "structure,",
+      "Figure6.9:UML",
+      "Diagram",
+      "StateMachineDiagram",
+      "StateMachineDiagram",
+      "states,"
+    ]
+  },
+  {
+    "page": 60,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "IDLE",
+      "VALIDATING",
+      "EXTRACTING",
+      "ERROR",
+      "INFERRING",
+      "PRESENTING",
+      "GRAD-CAM",
+      "Diagram",
+      "6.6.",
+      "SequenceDiagram",
+      "TheSequenceDiagram",
+      "Browser",
+      "FlaskAPI",
+      "MTCNN",
+      "PyTorchCNN",
+      "SQLiteDB",
+      "SequenceDiagram",
+      "6.6.",
+      "Diagram",
+      "Diagram"
+    ]
+  },
+  {
+    "page": 61,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      ":Preprocessor",
+      ":ClientBrowser",
+      ":FlaskGateway",
+      ":ModelInference",
+      ":DatabaseStore",
+      "Figure6.12:UMLCommunicationDiagram",
+      "ComponentDiagram",
+      "TheComponentDiagramillustratesthe",
+      "ofsoftware",
+      "andtheir",
+      "≪component≫",
+      "WebUI(Frontend)",
+      "≪component≫",
+      "FlaskRESTAPI",
+      "≪component≫",
+      "VisionPreprocessor",
+      "≪component≫",
+      "SQLitePersistence",
+      "≪component≫",
+      "Grad-CAMModule",
+      "≪component≫",
+      "PyTorchAICore",
+      "Figure6.13:",
+      "ComponentDiagram",
+      "9PackageDiagram",
+      "Package"
+    ]
+  },
+  {
+    "page": 62,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "app.presentation",
+      "(Templates,StaticCSS/JS)",
+      "app.controllers",
+      "(Routes,Auth,UploadHandler)",
+      "app.aiengine",
+      "(Detector,Preprocessing,Grad-CAM)",
+      "app.models",
+      "(User,DetectionRecord,DBSchema)",
+      "Figure6.14:",
+      "PackageDiagram",
+      "10DeploymentDiagram",
+      "TheDeploymentDiagram",
+      "execution"
+    ]
+  },
+  {
+    "page": 63,
+    "matches": [
+      "Chapter7",
+      "System",
+      "Thischapter",
+      "theengineering",
+      "processors(IntelCore",
+      "i5/i7orAMDRyzen5/7)",
+      "Python3.10+",
+      "astheprimarylanguagefor"
+    ]
+  },
+  {
+    "page": 64,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "IntegratedDevelopmentEnvironment(IDE):VisualStudioCode(VSCode)",
+      "language"
+    ]
+  },
+  {
+    "page": 65,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "MTCNN(Multi-taskCascadedConvolutionalNetworks):A",
+      "face"
+    ]
+  },
+  {
+    "page": 66,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "1.RequirementAnalysis",
+      "&ThreatModeling",
+      "6.ForensicTesting",
+      "&Evaluation",
+      "2.DatasetCuration",
+      "&Preprocessing",
+      "5.FlaskWebUI",
+      "&Integration",
+      "3.CNNArchitecture",
+      "&ModelTraining",
+      "4.Grad-CAMXAI",
+      "EngineIntegration",
+      "Thephasesofthe",
+      "modelare",
+      "asfollows:",
+      "RequirementAnalysis"
+    ]
+  },
+  {
+    "page": 67,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 68,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 69,
+    "matches": [
+      "8.1Experimentsneedtoconductforanalysis"
+    ]
+  },
+  {
+    "page": 70,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "in-the-wild",
+      "7,314",
+      "facesequencesextractedfrom"
+    ]
+  },
+  {
+    "page": 71,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "TP+TN+FP+FN",
+      ",Recall(TruePositiveRate,TPR)=",
+      "TP+FN",
+      "False",
+      "Rate",
+      "F1-Score=2×",
+      "Precision×Recall",
+      "Precision+Recall",
+      "2TP+FP+FN",
+      "theReceiverOperating",
+      "Characteristic(ROC)",
+      "truepositive",
+      "againstfalse",
+      "ROC-AUC=",
+      "TPR(τ)d(FPR(τ)",
+      "EqualErrorRate(EER)",
+      "threshold",
+      "wherefalse",
+      "acceptanceandfalserejection",
+      "EER=FPR(τ∗)",
+      "suchthatFPR(τ∗)=1−TPR(τ∗"
+    ]
+  },
+  {
+    "page": 72,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "AUC=0.500)",
+      "FalsePositiveRate",
+      "Figure8.",
+      "ROCCurves",
+      "thehighestTruePositiveRate",
+      "FalsePositiveRate"
+    ]
+  },
+  {
+    "page": 73,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "JPEGQualityFactor",
+      "Figure"
+    ]
+  },
+  {
+    "page": 74,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 75,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "ModelArchitecture",
+      "AccuracyPrecisionRecallF1-ScoreROC-AUC"
+    ]
+  },
+  {
+    "page": 76,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 78,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 79,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 80,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "state-of-the-artgenerative",
+      "suchas",
+      "Models"
+    ]
+  },
+  {
+    "page": 81,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "Theabilitytodetect,",
+      "manipulatedvisualmedia",
+      "SyntheticMediaDetectionSystem.",
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 82,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 83,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 85,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "Gradient-weightedClassActivationMapping(Grad-CAM)to"
+    ]
+  },
+  {
+    "page": 86,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  },
+  {
+    "page": 87,
+    "matches": [
+      "Bachelorof",
+      "inArtificialIntelligenceandDataScience",
+      "behavioralUMLdiagrams(Use",
+      "Case,Activity,Class,Sequence,",
+      "StateMachine,"
+    ]
+  },
+  {
+    "page": 88,
+    "matches": [
+      "SyntheticMediaDetectionSystem",
+      "InternationalJournal",
+      "ofProgressiveResearchinEngineeringManagementandScience(IJPREMS),Vol-",
+      "Issue10,October",
+      "e-ISSN:2583-1062,",
+      "ImpactFactor",
+      "DOI:https:",
+      "//www.doi.org/10.58257/"
+    ]
+  },
+  {
+    "page": 89,
+    "matches": [
+      "SyntheticMediaDetectionSystem"
+    ]
+  }
+]

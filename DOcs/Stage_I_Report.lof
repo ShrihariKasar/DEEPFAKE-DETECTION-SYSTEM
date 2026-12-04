@@ -2,33 +2,33 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {4.1}{\ignorespaces System Architecture of AI Based Synthetic Media Detection System}}{21}{figure.caption.75}%
+\contentsline {figure}{\numberline {4.1}{\ignorespaces System Architecture of AI Based Synthetic Media Detection System}}{19}{figure.caption.78}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {6.1}{\ignorespaces DFD Level I (Context Diagram)}}{35}{figure.caption.162}%
-\contentsline {figure}{\numberline {6.2}{\ignorespaces DFD Level II (Subsystem Decomposition Diagram)}}{36}{figure.caption.164}%
-\contentsline {figure}{\numberline {6.3}{\ignorespaces DFD Level III (Inference and Explainability Micro-level DFD)}}{37}{figure.caption.166}%
-\contentsline {figure}{\numberline {6.4}{\ignorespaces Control Flow Diagram (CFD)}}{38}{figure.caption.168}%
-\contentsline {figure}{\numberline {6.5}{\ignorespaces Entity-Relationship (E-R) Diagram}}{39}{figure.caption.170}%
-\contentsline {figure}{\numberline {6.6}{\ignorespaces UML Use Case Diagram}}{40}{figure.caption.173}%
-\contentsline {figure}{\numberline {6.7}{\ignorespaces UML Activity Diagram}}{41}{figure.caption.175}%
-\contentsline {figure}{\numberline {6.8}{\ignorespaces UML Class Diagram}}{42}{figure.caption.177}%
-\contentsline {figure}{\numberline {6.9}{\ignorespaces UML Object Diagram (Runtime Snapshot)}}{42}{figure.caption.179}%
-\contentsline {figure}{\numberline {6.10}{\ignorespaces UML State Machine Diagram}}{43}{figure.caption.181}%
-\contentsline {figure}{\numberline {6.11}{\ignorespaces UML Sequence Diagram}}{43}{figure.caption.183}%
-\contentsline {figure}{\numberline {6.12}{\ignorespaces UML Communication Diagram}}{44}{figure.caption.185}%
-\contentsline {figure}{\numberline {6.13}{\ignorespaces UML Component Diagram}}{44}{figure.caption.187}%
-\contentsline {figure}{\numberline {6.14}{\ignorespaces UML Package Diagram}}{45}{figure.caption.189}%
-\contentsline {figure}{\numberline {6.15}{\ignorespaces UML Deployment Diagram}}{45}{figure.caption.191}%
+\contentsline {figure}{\numberline {6.1}{\ignorespaces DFD Level I (Context Diagram)}}{32}{figure.caption.167}%
+\contentsline {figure}{\numberline {6.2}{\ignorespaces DFD Level II (Subsystem Decomposition Diagram)}}{33}{figure.caption.169}%
+\contentsline {figure}{\numberline {6.3}{\ignorespaces DFD Level III (Inference and Explainability Micro-level DFD)}}{34}{figure.caption.171}%
+\contentsline {figure}{\numberline {6.4}{\ignorespaces Control Flow Diagram (CFD)}}{35}{figure.caption.173}%
+\contentsline {figure}{\numberline {6.5}{\ignorespaces Entity-Relationship (E-R) Diagram}}{36}{figure.caption.175}%
+\contentsline {figure}{\numberline {6.6}{\ignorespaces UML Use Case Diagram}}{37}{figure.caption.178}%
+\contentsline {figure}{\numberline {6.7}{\ignorespaces UML Activity Diagram}}{38}{figure.caption.180}%
+\contentsline {figure}{\numberline {6.8}{\ignorespaces UML Class Diagram}}{39}{figure.caption.182}%
+\contentsline {figure}{\numberline {6.9}{\ignorespaces UML Object Diagram (Runtime Snapshot)}}{39}{figure.caption.184}%
+\contentsline {figure}{\numberline {6.10}{\ignorespaces UML State Machine Diagram}}{40}{figure.caption.186}%
+\contentsline {figure}{\numberline {6.11}{\ignorespaces UML Sequence Diagram}}{40}{figure.caption.188}%
+\contentsline {figure}{\numberline {6.12}{\ignorespaces UML Communication Diagram}}{41}{figure.caption.190}%
+\contentsline {figure}{\numberline {6.13}{\ignorespaces UML Component Diagram}}{41}{figure.caption.192}%
+\contentsline {figure}{\numberline {6.14}{\ignorespaces UML Package Diagram}}{42}{figure.caption.194}%
+\contentsline {figure}{\numberline {6.15}{\ignorespaces UML Deployment Diagram}}{42}{figure.caption.196}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {7.1}{\ignorespaces Agile-Iterative SDLC Workflow for AI Detection System}}{50}{figure.caption.201}%
+\contentsline {figure}{\numberline {7.1}{\ignorespaces Agile-Iterative SDLC Workflow for AI Detection System}}{46}{figure.caption.207}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {8.1}{\ignorespaces Expected ROC Curves Comparing Model Architectures on FaceForensics++ (C23)}}{56}{figure.caption.233}%
-\contentsline {figure}{\numberline {8.2}{\ignorespaces Expected Normalized Confusion Matrix for Synthetic Media Classification}}{57}{figure.caption.234}%
-\contentsline {figure}{\numberline {8.3}{\ignorespaces Expected Accuracy Retention Across Increasing JPEG Compression Perturbations}}{57}{figure.caption.235}%
+\contentsline {figure}{\numberline {8.1}{\ignorespaces Expected ROC Curves Comparing Model Architectures on FaceForensics++ (C23)}}{52}{figure.caption.240}%
+\contentsline {figure}{\numberline {8.2}{\ignorespaces Expected Normalized Confusion Matrix for Synthetic Media Classification}}{52}{figure.caption.241}%
+\contentsline {figure}{\numberline {8.3}{\ignorespaces Expected Accuracy Retention Across Increasing JPEG Compression Perturbations}}{53}{figure.caption.242}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {9.1}{\ignorespaces Multi-Dimensional Radar Chart Comparing System Capabilities Across Core Forensic Metrics}}{63}{figure.caption.256}%
-\contentsline {figure}{\numberline {9.2}{\ignorespaces Taxonomy of Real-World Deployment Domains for Synthetic Media Detection}}{65}{figure.caption.264}%
+\contentsline {figure}{\numberline {9.1}{\ignorespaces Multi-Dimensional Radar Chart Comparing System Capabilities Across Core Forensic Metrics}}{59}{figure.caption.264}%
+\contentsline {figure}{\numberline {9.2}{\ignorespaces Taxonomy of Real-World Deployment Domains for Synthetic Media Detection}}{61}{figure.caption.272}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {10.1}{\ignorespaces IJPREMS International Journal Publication Certificates: Salve Sakshi Ramdas and Kasar Kajal Shravan}}{72}{figure.caption.286}%
-\contentsline {figure}{\numberline {10.2}{\ignorespaces IJPREMS International Journal Publication Certificates: Maske Ruturani Dhanvant and Ahire Gayatri Ramesh}}{73}{figure.caption.287}%
+\contentsline {figure}{\numberline {10.1}{\ignorespaces IJPREMS International Journal Publication Certificates: Salve Sakshi Ramdas and Kasar Kajal Shravan}}{68}{figure.caption.296}%
+\contentsline {figure}{\numberline {10.2}{\ignorespaces IJPREMS International Journal Publication Certificates: Maske Ruturani Dhanvant and Ahire Gayatri Ramesh}}{69}{figure.caption.297}%
