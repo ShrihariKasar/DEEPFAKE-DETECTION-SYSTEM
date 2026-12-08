@@ -59,7 +59,7 @@ class DeepfakeDetector:
         self.profile_cascade = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_profileface.xml')
 
     def _load_model(self):
-        """Load trained ResNet-18 PyTorch weights."""
+        """Load trained ResNet-18 primary model plus optional EfficientNet-B0 & MobileNetV3-Large ensemble."""
         try:
             model = models.resnet18(weights=None)
             model.fc = nn.Linear(model.fc.in_features, 2)
@@ -72,6 +72,53 @@ class DeepfakeDetector:
             model.to(self.device)
             model.eval()
             self.model = model
+
+            # Load auxiliary ensemble models if available
+            self.ensemble_models = []
+            model_dir = os.path.dirname(self.model_path) or "model"
+
+            eff_path = os.path.join(model_dir, "best_effnet.pth")
+            if os.path.exists(eff_path):
+                eff = models.efficientnet_b0(weights=None)
+                eff.classifier[1] = nn.Linear(eff.classifier[1].in_features, 2)
+                eff.load_state_dict(torch.load(eff_path, map_location=self.device))
+                eff.to(self.device)
+                eff.eval()
+                self.ensemble_models.append(("EfficientNet-B0", eff, 0.25))
+                print(f"[Detector] Loaded ensemble backbone from {eff_path}")
+
+            mob_path = os.path.join(model_dir, "best_mobilenet.pth")
+            if os.path.exists(mob_path):
+                mob = models.mobilenet_v3_large(weights=None)
+                mob.classifier[3] = nn.Linear(mob.classifier[3].in_features, 2)
+                mob.load_state_dict(torch.load(mob_path, map_location=self.device))
+                mob.to(self.device)
+                mob.eval()
+                self.ensemble_models.append(("MobileNetV3-Large", mob, 0.35))
+                print(f"[Detector] Loaded ensemble backbone from {mob_path}")
+
+            # Load specialist pretrained Transformer models (Deepfake ViT + AI-Image SigLIP)
+            self.specialists = []
+            hf_cache = os.path.join(model_dir, "hf_cache")
+            try:
+                from transformers import AutoImageProcessor, AutoModelForImageClassification
+                specialist_specs = [
+                    ("ViT-Deepfake", "dima806/deepfake_vs_real_image_detection", 1),
+                    ("SigLIP-AI-Gen", "Ateeqq/ai-vs-human-image-detector", 0),
+                ]
+                for s_name, repo_id, fake_idx in specialist_specs:
+                    try:
+                        proc = AutoImageProcessor.from_pretrained(repo_id, cache_dir=hf_cache, local_files_only=True)
+                        s_mod = AutoModelForImageClassification.from_pretrained(repo_id, cache_dir=hf_cache, local_files_only=True)
+                    except Exception:
+                        proc = AutoImageProcessor.from_pretrained(repo_id, cache_dir=hf_cache)
+                        s_mod = AutoModelForImageClassification.from_pretrained(repo_id, cache_dir=hf_cache)
+                    s_mod.to(self.device)
+                    s_mod.eval()
+                    self.specialists.append((s_name, proc, s_mod, fake_idx))
+                    print(f"[Detector] Loaded transformer specialist: {s_name} ({repo_id})")
+            except Exception as spec_err:
+                print(f"[Detector Warning] Transformer specialists unavailable: {spec_err}")
         except Exception as e:
             print(f"[Detector Error] Failed loading model: {e}")
             raise e
@@ -280,7 +327,7 @@ class DeepfakeDetector:
         # 3. Grad-CAM Setup on model.layer4
         grad_cam = GradCAM(self.model, self.model.layer4)
 
-        # Forward pass (TTA averaged for stability against compression/pose bias)
+        # Forward pass (2-view TTA + Multi-Model Ensemble for maximum accuracy)
         with torch.no_grad():
             logits_flip = self.model(tensor_flip)
             probs_flip = torch.softmax(logits_flip, dim=1).cpu().numpy()[0]
@@ -288,36 +335,51 @@ class DeepfakeDetector:
         tensor.requires_grad = True
         logits = self.model(tensor)
         probs_orig = torch.softmax(logits, dim=1).detach().cpu().numpy()[0]
+        probs_resnet = (probs_orig + probs_flip) / 2.0
 
-        probs = (probs_orig + probs_flip) / 2.0
+        # Weighted ensemble fusion across ResNet-18 + EfficientNet-B0 + MobileNetV3-Large
+        resnet_weight = 0.40 if len(self.ensemble_models) == 2 else (0.60 if len(self.ensemble_models) == 1 else 1.0)
+        weighted_probs = probs_resnet * resnet_weight
+        total_weight = resnet_weight
 
-        # Index 0: Real, Index 1: Fake
-        raw_real_prob = float(probs[0])
-        raw_fake_prob = float(probs[1])
+        if self.ensemble_models:
+            with torch.no_grad():
+                t_no_grad = tensor.detach()
+                for _, aux_model, w in self.ensemble_models:
+                    p1 = torch.softmax(aux_model(t_no_grad), dim=1).cpu().numpy()[0]
+                    p2 = torch.softmax(aux_model(tensor_flip), dim=1).cpu().numpy()[0]
+                    weighted_probs += ((p1 + p2) / 2.0) * w
+                    total_weight += w
+
+        probs = weighted_probs / total_weight
+
+        # Index 0: Real, Index 1: Fake (Local CNN Ensemble)
+        cnn_fake_prob = float(probs[1])
+
+        # Specialist Transformer Inference (Face-Swap ViT + Diffusion/AI-Gen SigLIP)
+        # Run on full original image to avoid upscaling/interpolation blur on tight face crops
+        if getattr(self, "specialists", None):
+            pil_full = Image.fromarray(cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB))
+            spec_fake_scores = []
+            with torch.no_grad():
+                for _, proc, s_mod, fake_idx in self.specialists:
+                    inputs = proc(images=pil_full, return_tensors="pt").to(self.device)
+                    s_probs = torch.softmax(s_mod(**inputs).logits, dim=1)[0]
+                    spec_fake_scores.append(float(s_probs[fake_idx].item()))
+            specialist_fake_prob = max(spec_fake_scores)
+            raw_fake_prob = min(1.0, max(0.0, 0.85 * specialist_fake_prob + 0.15 * cnn_fake_prob))
+            raw_real_prob = 1.0 - raw_fake_prob
+        else:
+            raw_real_prob = float(probs[0])
+            raw_fake_prob = cnn_fake_prob
 
         # 4. Compute Forensic Spectral & Boundary Metrics first for multi-signal calibration
         metrics = self.compute_forensic_metrics(face_crop_bgr, raw_fake_prob)
 
-        # Multi-signal decision rule:
-        # Compressed real selfies (e.g. WhatsApp/mobile) can trigger borderline 0.50-0.71 raw fake_prob
-        # due to JPEG smoothing and tight cropping. Require either high neural certainty (>= 0.72)
-        # or moderate suspicion (>= 0.58) corroborated by FFT spectral / boundary anomalies.
-        has_spectral_evidence = (
-            metrics['fft_spectral_anomaly'] >= 42.0 or
-            metrics['boundary_anomaly'] >= 65.0
-        )
-        is_fake = (raw_fake_prob >= 0.72) or (raw_fake_prob >= 0.58 and has_spectral_evidence)
-
-        # Calibrate probabilities consistently when borderline false-positive is suppressed
-        if not is_fake and raw_fake_prob >= 0.48:
-            # Fuse with low spectral/noise evidence so displayed probabilities reflect authenticity
-            spectral_factor = (metrics['fft_spectral_anomaly'] * 0.5 + metrics['noise_variance'] * 0.5) / 100.0
-            fake_prob = round(min(0.42, raw_fake_prob * 0.45 + spectral_factor * 0.15), 4)
-            real_prob = round(1.0 - fake_prob, 4)
-            metrics = self.compute_forensic_metrics(face_crop_bgr, fake_prob)
-        else:
-            real_prob = raw_real_prob
-            fake_prob = raw_fake_prob
+        # Standard decision threshold (0.52) tuned for the WhatsApp-robust multi-paradigm model
+        is_fake = raw_fake_prob >= 0.52
+        real_prob = raw_real_prob
+        fake_prob = raw_fake_prob
 
         verdict = "Deepfake Detected" if is_fake else "Authentic / Real"
         confidence = fake_prob if is_fake else real_prob
