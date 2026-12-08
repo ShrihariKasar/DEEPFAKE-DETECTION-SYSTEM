@@ -31,7 +31,7 @@
             <div class="forensic-card h-100 d-flex flex-column">
                 <div class="d-flex justify-content-between align-items-center mb-3">
                     <span class="forensic-header-tag"><i class="bi bi-camera me-1"></i> VISUAL EVIDENCE & ATTENTION MAPS</span>
-                    <span class="badge border border-secondary text-muted small p-2" style="background: var(--bg-surface-elevated, #10192e);">
+                    <span class="badge border border-secondary text-light small p-2" style="background: var(--bg-surface-elevated, #10192e);">
                         {% if scan.face_detected %}
                             <i class="bi bi-person-bounding-box text-success me-1"></i> Face Isolated
                         {% else %}
@@ -70,7 +70,7 @@
                     <!-- 1. Overlay Tab -->
                     <div class="tab-pane fade show active w-100" id="content-overlay" role="tabpanel">
                         {% if scan.overlay_path %}
-                            <img src="/uploads/{{ scan.overlay_path }}" class="img-fluid rounded shadow-lg" style="max-height: 440px; object-fit: contain; border: 1px solid rgba(255, 255, 255, 0.1);" alt="Artifact Overlay">
+                            <img src="/uploads/{{ scan.overlay_path }}" class="img-fluid rounded shadow-lg" style="width: 100%; max-width: 380px; max-height: 420px; object-fit: contain; border: 1px solid rgba(255, 255, 255, 0.1);" alt="Artifact Overlay">
                             <div class="mt-3 text-secondary small font-monospace"><i class="bi bi-info-circle text-info me-1"></i> Grad-CAM tensor blended with facial structure (Cyan box: suspicious region)</div>
                         {% else %}
                             <p class="text-muted">Overlay map not generated.</p>
@@ -80,7 +80,7 @@
                     <!-- 2. Heatmap Tab -->
                     <div class="tab-pane fade w-100" id="content-heatmap" role="tabpanel">
                         {% if scan.heatmap_path %}
-                            <img src="/uploads/{{ scan.heatmap_path }}" class="img-fluid rounded shadow-lg" style="max-height: 440px; object-fit: contain; border: 1px solid rgba(255, 255, 255, 0.1);" alt="Grad-CAM Heatmap">
+                            <img src="/uploads/{{ scan.heatmap_path }}" class="img-fluid rounded shadow-lg" style="width: 100%; max-width: 380px; max-height: 420px; object-fit: contain; border: 1px solid rgba(255, 255, 255, 0.1);" alt="Grad-CAM Heatmap">
                             <div class="mt-3 text-secondary small font-monospace"><i class="bi bi-fire text-danger me-1"></i> ResNet-18 Layer 4 Class Activation Intensity (Jet Spectrum)</div>
                         {% else %}
                             <p class="text-muted">Heatmap not available.</p>
@@ -90,7 +90,7 @@
                     <!-- 3. Facial ROI Tab -->
                     <div class="tab-pane fade w-100" id="content-face" role="tabpanel">
                         {% if scan.face_crop_path %}
-                            <img src="/uploads/{{ scan.face_crop_path }}" class="img-fluid rounded shadow-lg" style="max-height: 440px; object-fit: contain; border: 1px solid rgba(255, 255, 255, 0.1);" alt="Facial ROI Crop">
+                            <img src="/uploads/{{ scan.face_crop_path }}" class="img-fluid rounded shadow-lg" style="width: 100%; max-width: 380px; max-height: 420px; object-fit: contain; border: 1px solid rgba(255, 255, 255, 0.1);" alt="Facial ROI Crop">
                             <div class="mt-3 text-secondary small font-monospace"><i class="bi bi-bounding-box text-success me-1"></i> Cropped facial bounding region with 25% contextual border padding</div>
                         {% else %}
                             <p class="text-muted">Face crop not available.</p>
